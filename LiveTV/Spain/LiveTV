@@ -1772,7 +1772,7 @@
     "tvg_id": "",
     "tvg_name": "Radio Chanquete",
     "type": "Radio_Andalucía",
-    "url": "http://185.23.192.118:8014/;stream.mp3",
+    "url": "https://radio-chanquete-revision-2026.independentforge.chatgpt.site/api/services/chanquete_guadalhorce/live",
     "img": "https://graph.facebook.com/radiochanquete/picture?width=200&height=200"
   },
   {

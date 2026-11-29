@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T17:34:42+01:00",
+  "date": "2026-11-29T17:40:56+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -2028,7 +2028,7 @@
         "logo": "https://graph.facebook.com/radiochanquete/picture?width=200&height=200",
         "group": "Radio_Andalucía",
         "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "http://185.23.192.118:8014/;stream.mp3"
+        "url": "https://radio-chanquete-revision-2026.independentforge.chatgpt.site/api/services/chanquete_guadalhorce/live"
       },
       {
         "name": "La Mega Málaga",

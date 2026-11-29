@@ -442,7 +442,7 @@ https://eu8.fastcast4u.com/proxy/spectrumcds2?mp=/1
 #EXTINF:-1 tvg-name="Fiebre Latina Radio" tvg-logo="https://graph.facebook.com/fiebrelatinaradio/picture?width=200&height=200" group-title="Radio_Andalucía",Fiebre Latina Radio
 https://eu1.lhdserver.es:9035/stream
 #EXTINF:-1 tvg-name="Radio Chanquete" tvg-logo="https://graph.facebook.com/radiochanquete/picture?width=200&height=200" group-title="Radio_Andalucía",Radio Chanquete
-http://185.23.192.118:8014/;stream.mp3
+https://radio-chanquete-revision-2026.independentforge.chatgpt.site/api/services/chanquete_guadalhorce/live
 #EXTINF:-1 tvg-name="La Mega Málaga" tvg-logo="https://graph.facebook.com/lamegacostadelsol/picture?width=200&height=200" group-title="Radio_Andalucía",La Mega Málaga
 https://streaming2.elitecomunicacion.es:8220/stream?type=.mp3
 #EXTINF:-1 tvg-name="Canal Málaga RTV" tvg-logo="https://graph.facebook.com/CanalMalagaRTVMunicipal/picture?width=200&height=200" group-title="Radio_Andalucía",Canal Málaga RTV

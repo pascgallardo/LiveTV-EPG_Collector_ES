@@ -1484,7 +1484,7 @@ Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Radio Chanquete
 TvgName: Radio Chanquete
-URL: http://185.23.192.118:8014/;stream.mp3
+URL: https://radio-chanquete-revision-2026.independentforge.chatgpt.site/api/services/chanquete_guadalhorce/live
 Logo: https://graph.facebook.com/radiochanquete/picture?width=200&height=200
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
