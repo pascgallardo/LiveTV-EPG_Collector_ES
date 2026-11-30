@@ -160,22 +160,6 @@
     "img": "https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649"
   },
   {
-    "name": "Atreseries (480p)",
-    "tvg_id": "Atreseries.es@SD",
-    "tvg_name": "",
-    "type": "Generalistas",
-    "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png"
-  },
-  {
-    "name": "Atreseries H (1080p)",
-    "tvg_id": "Atreseries.es@HD",
-    "tvg_name": "",
-    "type": "Generalistas",
-    "url": "https://ignac16.github.io/voxel-tv-streams/a3s.mpd",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png"
-  },
-  {
     "name": "Nova (Spain)",
     "tvg_id": "Nova.es@SD",
     "tvg_name": "",
