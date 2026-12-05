@@ -104,6 +104,27 @@ URL: https://live.s2l.workers.dev/hls/bemad
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/bemad_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
+Name: BOM Cine
+TvgID: BOM Cine
+TvgName: BOM Cine
+URL: https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+Logo: https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: Squirrel
+TvgID: Squirrel TV
+TvgName: Squirrel
+URL: https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+Logo: https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: Squirrel2
+TvgID: Squirrel 2
+TvgName: Squirrel2
+URL: https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+Logo: https://pbs.twimg.com/profile_images/2007038154994294784/NqJe7hvI_200x200.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
 Name: TRECE
 TvgID: TRECE
 TvgName: TRECE
@@ -123,75 +144,6 @@ TvgID: El Toro TV
 TvgName: El Toro TV
 URL: https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
 Logo: https://graph.facebook.com/eltorotv.es/picture?width=200&height=200
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: La Septima (1080p)
-TvgID: La Séptima
-URL: https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
-Logo: https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Nova (Spain)
-TvgID: Nova.es@SD
-URL: https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd
-Logo: https://i.imgur.com/Vx1F4o5.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Nova (Spain) (1080p)
-TvgID: Nova.es@HD
-URL: https://ignac16.github.io/voxel-tv-streams/nova.mpd
-Logo: https://i.imgur.com/Vx1F4o5.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Mega (Spain)
-TvgID: Mega.es@SD
-URL: https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd
-Logo: https://i.imgur.com/Udrt2eK.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Mega (Spain) (1080p)
-TvgID: Mega.es@HD
-URL: https://ignac16.github.io/voxel-tv-streams/mega.mpd
-Logo: https://i.imgur.com/Udrt2eK.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Generalistas",DMAX (Spain)
-TvgID: DMAX.es@SD
-URL: http://90.163.85.113:8093/stream/51/index.m3u8
-Logo: https://i.imgur.com/En2sLlW.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Squirrel (576p)
-TvgID: Squirrel.es@SD
-URL: https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8
-Logo: https://i.imgur.com/9y8VcBr.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Bom Cine (576p)
-TvgID: BomCine.es@SD
-URL: https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Squirrel
-TvgID: Squirrel.TV
-TvgName: Squirrel
-URL: https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
-Logo: https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Squirrel2
-TvgID: Squirrel2.TV
-TvgName: Squirrel2
-URL: https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
-Logo: https://pbs.twimg.com/profile_images/2007038154994294784/NqJe7hvI_200x200.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: BOM Cine
-TvgID: BOM.TV
-TvgName: BOM Cine
-URL: https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
-Logo: https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -234,13 +186,6 @@ Name: Parlamento de Andalucía
 TvgName: Parlamento de Andalucía
 URL: https://stream2.parlamentodeandalucia.es/realizacion4/realizacion4/playlist.m3u8
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/parlamentoandalucia_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: 9 La Loma TV
-TvgID: 9LaLoma.TV
-TvgName: 9 La Loma TV
-URL: https://9laloma.tv/live.m3u8
-Logo: https://graph.facebook.com/9laloma/picture?width=200&height=200
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -313,6 +258,13 @@ URL: https://rtvelivestream.rtve.es/eventual/gofast/playm11_main.m3u8
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rtveplayconciertosradio3_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
+Name: RTVE 70 años (RTVE)
+TvgID: RTVE_PopUp2.TV
+TvgName: RTVE 70 años (RTVE)
+URL: https://rtvelivestream.rtve.es/eventual/gofast/playm28_main_dvr.m3u8
+Logo: https://graph.facebook.com/rtveplay/picture?width=200&height=200
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
 Name: El club de la comedia
 TvgID: El club de la comedia
 URL: https://fast-channels.atresmedia.com/ca769461bc00ac74ddd0c63941fefbae84cc9fa4/648f47f7a2ffb0e40aeff3ad/648f47f7a2ffb0e40aeff3ad/1.m3u8
@@ -358,13 +310,6 @@ TvgID: Flooxer
 TvgName: Canal Flooxer
 URL: https://live.s2l.workers.dev/hls/flooxer
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/canal_flooxer_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: RTVE 70 años (RTVE)
-TvgID: RTVE_PopUp2.TV
-TvgName: RTVE 70 años (RTVE)
-URL: https://rtvelivestream.rtve.es/eventual/gofast/playm28_main_dvr.m3u8
-Logo: https://graph.facebook.com/rtveplay/picture?width=200&height=200
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -443,20 +388,6 @@ TvgID: Top_Barça.TV
 TvgName: Top Barça
 URL: https://amg17560-fcb-amg17560c3-lg-es-11383.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcacatala-lges/playlist.m3u8
 Logo: https://graph.facebook.com/fcbarcelona/picture?width=200&height=200
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Horse TV
-TvgID: Horse.TV
-TvgName: Horse TV
-URL: https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
-Logo: https://graph.facebook.com/horsetvES/picture?width=200&height=200
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Nautical Channel
-TvgID: Nautical_Channel.TV
-TvgName: Nautical Channel
-URL: https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
-Logo: https://graph.facebook.com/nauticalchannelesp/picture?width=200&height=200
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -731,20 +662,6 @@ URL: https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsE
 Logo: https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: Pitufo TV
-TvgID: pitufo-tv
-TvgName: Pitufo TV
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5444&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD130000205_20241022T050609SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Pocoyó
-TvgID: Pocoyó
-TvgName: Pocoyó
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5626&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20250211T014050SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 
 Group: Films
 Name: LG 1
@@ -762,176 +679,6 @@ URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=13958&avod=1&coppa=0&
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/lg1spotlight_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: Sony One Hits Comedia
-TvgID: Sony One Hits Comedia
-URL: https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8
-Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-hitscomedia_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Sony One Hits Acción
-TvgID: Sony One Hits Acción
-URL: https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/playlist.m3u8
-Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-hitsaccion_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Movisphere
-TvgID: ES4200001MR
-URL: https://amg00353-amg00353c71-lg-es-10828.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatetvfast-moviespherespain-lges/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
-Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/moviesphere_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Runtime Acción
-TvgID: Runtime Acción
-TvgName: Runtime Acción
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6125&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD80000288_20260915T035850SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Runtime Thriller+Terror
-TvgID: /esruntime-thrillerterror
-TvgName: Runtime Thriller+Terror
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6120&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_thriller_16x9_0.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Runtime Comedia
-TvgID: Runtime Comedia
-TvgName: Runtime Comedia
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6131&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD8000033W_20250722T005652SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Runtime Crimen
-TvgID: Runtime Crimen
-TvgName: Runtime Crimen
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=3527&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_crimen_16x9.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Runtime Familia
-TvgID: RunTime Familia
-TvgName: Runtime Familia
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=4647&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700004C8_20260127T040120SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Runtime Romance
-TvgID: Runtime Romance
-TvgName: Runtime Romance
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=3056&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800004KU_20260804T051244SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Runtime Clásicos
-TvgID: RunTime Clásicos
-TvgName: Runtime Clásicos
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=3053&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_clasicos_16x9.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: MyTime Movi Network
-TvgID: MyTime Movie Network (Rakuten TV)
-TvgName: MyTime Movie Network
-URL: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00500-studiocitypictu-mytimespanish-runtimees/playlist.m3u8?ip=83.50.115.160&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20Chrome%2F133%20Safari%2F537.36&dnt=0&app_bundle=com.ammo.runtime.tv.html5&app_name=Runtime&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&content_episode=&content_season=&content_livestream=0&channel_name=run&network_name=&did=e9efef91879a6d667956dc70155dec35&us_privacy=1NNN&gdpr_consent=0&gdpr=1&lmt=0&device_make=&device_model=
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA2200004G5_20260127T040117SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Cines Verdi
-TvgID: Cines Verdi TV
-TvgName: Cines Verdi
-URL: https://daiconnect.com/live/hls/tvup/rt-cv/.m3u8?DAdID={{DEVICE_ID}}&USrGDPRC={{CONSENT}}
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700011AZ_20241022T050514SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Cine Feel Good
-TvgID: Cine Feel Good
-TvgName: FeelGood
-URL: https://daiconnect.com/live/hls/tvup/rt-fg/.m3u8?DAdID={{DEVICE_ID}}&USrGDPRC={{CONSENT}}
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700012RP_20241022T050510SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Film&Co
-TvgID: filmco
-TvgName: Film&Co
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5625&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/filmco_-_logo_y_fondo_0.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Sangre Fría
-TvgID: Sangre Fría
-TvgName: Sangre Fría
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6130&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/f5457ac0-sangre_fria_1920x1080_0.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Sundance TV (Spain)
-TvgID: SundanceTV.es@SD
-URL: https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-
-Group: Shows
-Name: Sony One Series Comedia
-TvgID: Sony One Series Comedia
-URL: https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-831-ES-SONYONESERIESCOMEDIA-LG_ES/playlist.m3u8
-Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-seriescomedia_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Sony One Éxitos
-TvgID: Sony One Éxitos
-URL: https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/playlist.m3u8
-Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-exitos_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Sony One The Blacklist
-TvgID: Sony One The Blacklist
-URL: https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/playlist.m3u8
-Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-blacklist_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Runtime Series
-TvgID: Runtime Series
-TvgName: Runtime Series
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6132&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Águila Roja
-TvgID: /esaguila-roja
-TvgName: Águila Roja
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=15230&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500005BP_20250610T010520SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Ana y los 7
-TvgID: ana-y-los-7
-TvgName: Ana y los 7
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=2722&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_ana_y_los_7_16x9_v2.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Curro Jiménez
-TvgID: curro-jimenez
-TvgName: Curro Jiménez
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=3435&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_curro_jimenez_16x9_v2.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Rebelde
-TvgID: rebelde
-TvgName: Rebelde
-URL: https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16402&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5
-Logo: https://img.static-ottera.com/prod/run/linear_channel/logo/QAzPD4zniCaQPONpwXrDlvNnYTRwTbefD50G-nf9KhM.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Los Asesinatos de Midsomer
-TvgID: LosAsesinatosdeMidsomer.us@Spain
-TvgName: Los Asesinatos de Midsomer
-URL: https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES80000246_20260811T161506SQUARE.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 
 Group: Int. Europa
 Name: TVE Internacional Europa
@@ -946,12 +693,6 @@ TvgID: Star TVE HD
 TvgName: Star TVE Europa
 URL: https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/startve_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: TRT Haber Turquía
-TvgName: TRT Haber Turquía
-URL: https://tv-trthaber.medya.trt.com.tr/master.m3u8
-Logo: https://graph.facebook.com/trthaber/picture?width=200&height=200
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -1777,11 +1518,25 @@ URL: https://jmp2.uk/plu-65b91e530d9ab40008340d8d.m3u8
 Logo: https://images.pluto.tv/channels/65b91e530d9ab40008340d8d/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
+Name: Ana y los 7
+TvgID: 5f1acce7f17797000718f9be
+TvgName: Ana y los 7
+URL: https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8
+Logo: https://images.pluto.tv/channels/5f1acce7f17797000718f9be/colorLogoPNG.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
 Name: BBC Series
 TvgID: 60dafb9a0df1ba000758d37b
 TvgName: BBC Series
 URL: https://jmp2.uk/plu-60dafb9a0df1ba000758d37b.m3u8
 Logo: https://images.pluto.tv/channels/60dafb9a0df1ba000758d37b/colorLogoPNG_1770367705306.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: Curro Jiménez
+TvgID: 5f1acd36779de70007a680d1
+TvgName: Curro Jiménez
+URL: https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8
+Logo: https://images.pluto.tv/channels/5f1acd36779de70007a680d1/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Embrujadas
@@ -1833,6 +1588,13 @@ URL: https://jmp2.uk/plu-65dded6966eec80008947157.m3u8
 Logo: https://images.pluto.tv/channels/65dded6966eec80008947157/colorLogoPNG_1775051870040.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
+Name: Águila Roja
+TvgID: 6812206e1b3e3be031a5c363
+TvgName: Águila Roja
+URL: https://jmp2.uk/plu-6812206e1b3e3be031a5c363.m3u8
+Logo: https://images.pluto.tv/channels/6812206e1b3e3be031a5c363/colorLogoPNG_1754647874286.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
 Name: Los Mosqueteros
 TvgID: 67c7249be979b84e78ca43ff
 TvgName: Los Mosqueteros
@@ -1866,6 +1628,13 @@ TvgID: 60d3574e97f10800078455de
 TvgName: Doctor Who
 URL: https://jmp2.uk/plu-60d3574e97f10800078455de.m3u8
 Logo: https://images.pluto.tv/channels/60d3574e97f10800078455de/colorLogoPNG_1792573918778.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: Rebelde
+TvgID: 6a9a8fbd8cc64f2b2b40c83c
+TvgName: Rebelde
+URL: https://jmp2.uk/plu-6a9a8fbd8cc64f2b2b40c83c.m3u8
+Logo: https://images.pluto.tv/channels/6a9a8fbd8cc64f2b2b40c83c/colorLogoPNG_1789113326784.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: AnimeVisión
@@ -2050,6 +1819,13 @@ TvgID: 6964d2179ba4ac18051a18ce
 TvgName: Léo Mattéï: Brigada de protección
 URL: https://jmp2.uk/plu-6964d2179ba4ac18051a18ce.m3u8
 Logo: https://images.pluto.tv/channels/6964d2179ba4ac18051a18ce/colorLogoPNG_1777976845815.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: Los Asesinatos de Midsomer
+TvgID: 5f1aca8310a30e00074fab92
+TvgName: Los Asesinatos de Midsomer
+URL: https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8
+Logo: https://images.pluto.tv/channels/5f1aca8310a30e00074fab92/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Los misterios de Murdoch
@@ -4375,6 +4151,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-650b5bb
 Logo: https://provider-static.plex.tv/epg/cms/production/cbce9562-c7a6-460c-9d07-02ab8724bbc5/Light_Logo__Mythical_24_7_1500x1000.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: MyTime Movie Network
+TvgID: 643054b1fc3be59477853717-64487696af92c31f4a190bc4
+TvgName: MyTime Movie Network
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-64487696af92c31f4a190bc4/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/eb43f8a1-fb9e-4a1b-b0db-0d720db95f66/MT_PLEX_1500x1000_SPAIN_WHITE_-_Sam_Abraham.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Naturaleza
 TvgID: 643054b1fc3be59477853717-666e2178d91d13cb4c8cbb75
 TvgName: Naturaleza
@@ -4485,6 +4268,13 @@ TvgID: 643054b1fc3be59477853717-63ec0b739866d8d2120ac759
 TvgName: PickleTV
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-63ec0b739866d8d2120ac759/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
 Logo: https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Pitufo TV
+TvgID: 643054b1fc3be59477853717-639ba57d3f4612cc150a5723
+TvgName: Pitufo TV
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-639ba57d3f4612cc150a5723/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/352d158b-9349-41a8-a273-af1eea090ce6/pitufotv_logo_dark_-_Jordan_Warkol.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: Platos Sucios
@@ -4599,6 +4389,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6470477
 Logo: https://provider-static.plex.tv/epg/cms/production/518ddf05-c7a3-4c37-aa51-1c0dde8e671b/Logo---white_Ben_Deloughery.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: Runtime Acción
+TvgID: 643054b1fc3be59477853717-668420c2cd6f1d3940941157
+TvgName: Runtime Acción
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-668420c2cd6f1d3940941157/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/39d2ddfb-c83e-4dbd-85dd-748e951f3c1b/Runtime_ES_Accion_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Runtime Ana y los 7
 TvgID: 643054b1fc3be59477853717-66841fb8702b9db9f817725a
 TvgName: Runtime Ana y los 7
@@ -4606,11 +4403,60 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841fb
 Logo: https://provider-static.plex.tv/epg/cms/production/b69028cf-3d86-4e92-a816-e5f4dfff47e7/Runtime_ES_Ana_y_Los_7_Dark_Mode_Logordx.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: Runtime Clásicos
+TvgID: 643054b1fc3be59477853717-66841b30702b9db9f8177258
+TvgName: Runtime Clásicos
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841b30702b9db9f8177258/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/8019022a-2401-4d51-990c-fdf0f5ac1f54/Runtime_ES_Clasicos_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Runtime Comedia
+TvgID: 643054b1fc3be59477853717-66841966702b9db9f8177256
+TvgName: Runtime Comedia
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841966702b9db9f8177256/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/05de98ea-6a31-46f4-9b8e-07c344d66510/Runtime_ES_Comedia_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Runtime Crimen
+TvgID: 643054b1fc3be59477853717-66840a26cd6f1d3940941155
+TvgName: Runtime Crimen
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840a26cd6f1d3940941155/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/54114614-0221-4487-bcae-168f29eb082f/Runtime_ES_Crimen_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Runtime Familia
+TvgID: 643054b1fc3be59477853717-66840486cd6f1d3940941151
+TvgName: Runtime Familia
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840486cd6f1d3940941151/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/c0981fcf-6369-4c85-9a6e-09413be0911d/Runtime_ES_Familia_Attribution_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Runtime Romance
+TvgID: 643054b1fc3be59477853717-668402fa702b9db9f8177254
+TvgName: Runtime Romance
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-668402fa702b9db9f8177254/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/de846d7d-8bcd-4d63-876f-5b15c3368f9a/Runtime_BR_Romance_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Runtime Series
+TvgID: 643054b1fc3be59477853717-6684011fcd6f1d394094114d
+TvgName: Runtime Series
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6684011fcd6f1d394094114d/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/077da4d3-b10f-4487-8765-3806a693f8fd/Runtime_ES_Series_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Runtime Thriller
 TvgID: 643054b1fc3be59477853717-6683fcdf702b9db9f8177252
 TvgName: Runtime Thriller
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6683fcdf702b9db9f8177252/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
 Logo: https://provider-static.plex.tv/epg/cms/production/0a1ddcc9-f356-4dec-9d9f-f019d4f24004/Runtime_ES_Thriller_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Sangre Fría
+TvgID: 643054b1fc3be59477853717-66842aa2cd6f1d3940941159
+TvgName: Sangre Fría
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66842aa2cd6f1d3940941159/?X-Plex-Token=zfTTykcamzPiVsvw6Eny
+Logo: https://provider-static.plex.tv/epg/cms/production/2a8afd09-cee5-42af-aa6f-ddb9918abd19/Sangre_Fria_Dark_Mode_Logordx.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: Shark Tank
@@ -5433,6 +5279,13 @@ TvgID: ES5000001CS
 TvgName: LooLoo Kids
 URL: https://jmp2.uk/stvp-ES5000001CS
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES5000001CS_20250218T035957SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: Pocoyó
+TvgID: ESBC3900004ED
+TvgName: Pocoyó
+URL: https://jmp2.uk/stvp-ESBC3900004ED
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20250211T014050SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: Mr Bean Animated

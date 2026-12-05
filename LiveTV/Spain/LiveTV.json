@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04T17:36:52+01:00",
+  "date": "2026-12-05T17:46:07+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -138,6 +138,33 @@
         "url": "https://live.s2l.workers.dev/hls/bemad"
       },
       {
+        "name": "BOM Cine",
+        "tvg_id": "BOM Cine",
+        "tvg_name": "BOM Cine",
+        "logo": "https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg",
+        "group": "Generalistas",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
+      },
+      {
+        "name": "Squirrel",
+        "tvg_id": "Squirrel TV",
+        "tvg_name": "Squirrel",
+        "logo": "https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg",
+        "group": "Generalistas",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
+      },
+      {
+        "name": "Squirrel2",
+        "tvg_id": "Squirrel 2",
+        "tvg_name": "Squirrel2",
+        "logo": "https://pbs.twimg.com/profile_images/2007038154994294784/NqJe7hvI_200x200.jpg",
+        "group": "Generalistas",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
+      },
+      {
         "name": "TRECE",
         "tvg_id": "TRECE",
         "tvg_name": "TRECE",
@@ -163,105 +190,6 @@
         "group": "Generalistas",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8"
-      },
-      {
-        "name": "La Septima (1080p)",
-        "tvg_id": "La Séptima",
-        "tvg_name": "",
-        "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd"
-      },
-      {
-        "name": "Nova (Spain)",
-        "tvg_id": "Nova.es@SD",
-        "tvg_name": "",
-        "logo": "https://i.imgur.com/Vx1F4o5.png",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd"
-      },
-      {
-        "name": "Nova (Spain) (1080p)",
-        "tvg_id": "Nova.es@HD",
-        "tvg_name": "",
-        "logo": "https://i.imgur.com/Vx1F4o5.png",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://ignac16.github.io/voxel-tv-streams/nova.mpd"
-      },
-      {
-        "name": "Mega (Spain)",
-        "tvg_id": "Mega.es@SD",
-        "tvg_name": "",
-        "logo": "https://i.imgur.com/Udrt2eK.png",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd"
-      },
-      {
-        "name": "Mega (Spain) (1080p)",
-        "tvg_id": "Mega.es@HD",
-        "tvg_name": "",
-        "logo": "https://i.imgur.com/Udrt2eK.png",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://ignac16.github.io/voxel-tv-streams/mega.mpd"
-      },
-      {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Generalistas\",DMAX (Spain)",
-        "tvg_id": "DMAX.es@SD",
-        "tvg_name": "",
-        "logo": "https://i.imgur.com/En2sLlW.png",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "http://90.163.85.113:8093/stream/51/index.m3u8"
-      },
-      {
-        "name": "Squirrel (576p)",
-        "tvg_id": "Squirrel.es@SD",
-        "tvg_name": "",
-        "logo": "https://i.imgur.com/9y8VcBr.png",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8"
-      },
-      {
-        "name": "Bom Cine (576p)",
-        "tvg_id": "BomCine.es@SD",
-        "tvg_name": "",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8"
-      },
-      {
-        "name": "Squirrel",
-        "tvg_id": "Squirrel.TV",
-        "tvg_name": "Squirrel",
-        "logo": "https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
-      },
-      {
-        "name": "Squirrel2",
-        "tvg_id": "Squirrel2.TV",
-        "tvg_name": "Squirrel2",
-        "logo": "https://pbs.twimg.com/profile_images/2007038154994294784/NqJe7hvI_200x200.jpg",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
-      },
-      {
-        "name": "BOM Cine",
-        "tvg_id": "BOM.TV",
-        "tvg_name": "BOM Cine",
-        "logo": "https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg",
-        "group": "Generalistas",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
       }
     ],
     "Andalucía": [
@@ -318,15 +246,6 @@
         "group": "Andalucía",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://stream2.parlamentodeandalucia.es/realizacion4/realizacion4/playlist.m3u8"
-      },
-      {
-        "name": "9 La Loma TV",
-        "tvg_id": "9LaLoma.TV",
-        "tvg_name": "9 La Loma TV",
-        "logo": "https://graph.facebook.com/9laloma/picture?width=200&height=200",
-        "group": "Andalucía",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://9laloma.tv/live.m3u8"
       }
     ],
     "Eventuales": [
@@ -421,6 +340,15 @@
         "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm11_main.m3u8"
       },
       {
+        "name": "RTVE 70 años (RTVE)",
+        "tvg_id": "RTVE_PopUp2.TV",
+        "tvg_name": "RTVE 70 años (RTVE)",
+        "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
+        "group": "Eventuales",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm28_main_dvr.m3u8"
+      },
+      {
         "name": "El club de la comedia",
         "tvg_id": "El club de la comedia",
         "tvg_name": "",
@@ -482,15 +410,6 @@
         "group": "Eventuales",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://live.s2l.workers.dev/hls/flooxer"
-      },
-      {
-        "name": "RTVE 70 años (RTVE)",
-        "tvg_id": "RTVE_PopUp2.TV",
-        "tvg_name": "RTVE 70 años (RTVE)",
-        "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
-        "group": "Eventuales",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm28_main_dvr.m3u8"
       }
     ],
     "Informativos": [
@@ -594,24 +513,6 @@
         "group": "Deportivos",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://amg17560-fcb-amg17560c3-lg-es-11383.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcacatala-lges/playlist.m3u8"
-      },
-      {
-        "name": "Horse TV",
-        "tvg_id": "Horse.TV",
-        "tvg_name": "Horse TV",
-        "logo": "https://graph.facebook.com/horsetvES/picture?width=200&height=200",
-        "group": "Deportivos",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8"
-      },
-      {
-        "name": "Nautical Channel",
-        "tvg_id": "Nautical_Channel.TV",
-        "tvg_name": "Nautical Channel",
-        "logo": "https://graph.facebook.com/nauticalchannelesp/picture?width=200&height=200",
-        "group": "Deportivos",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8"
       }
     ],
     "Cocina": [
@@ -978,24 +879,6 @@
         "group": "Infantiles",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES"
-      },
-      {
-        "name": "Pitufo TV",
-        "tvg_id": "pitufo-tv",
-        "tvg_name": "Pitufo TV",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD130000205_20241022T050609SQUARE.png",
-        "group": "Infantiles",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5444&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Pocoyó",
-        "tvg_id": "Pocoyó",
-        "tvg_name": "Pocoyó",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20250211T014050SQUARE.png",
-        "group": "Infantiles",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5626&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
       }
     ],
     "Films": [
@@ -1025,233 +908,6 @@
         "group": "Films",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13958&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_sp&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1"
-      },
-      {
-        "name": "Sony One Hits Comedia",
-        "tvg_id": "Sony One Hits Comedia",
-        "tvg_name": "",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-hitscomedia_cuadrado.jpg",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8"
-      },
-      {
-        "name": "Sony One Hits Acción",
-        "tvg_id": "Sony One Hits Acción",
-        "tvg_name": "",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-hitsaccion_cuadrado.jpg",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/playlist.m3u8"
-      },
-      {
-        "name": "Movisphere",
-        "tvg_id": "ES4200001MR",
-        "tvg_name": "",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/moviesphere_cuadrado.jpg",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://amg00353-amg00353c71-lg-es-10828.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatetvfast-moviespherespain-lges/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]"
-      },
-      {
-        "name": "Runtime Acción",
-        "tvg_id": "Runtime Acción",
-        "tvg_name": "Runtime Acción",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD80000288_20260915T035850SQUARE.png",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6125&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Runtime Thriller+Terror",
-        "tvg_id": "/esruntime-thrillerterror",
-        "tvg_name": "Runtime Thriller+Terror",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_thriller_16x9_0.jpg",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6120&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Runtime Comedia",
-        "tvg_id": "Runtime Comedia",
-        "tvg_name": "Runtime Comedia",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD8000033W_20250722T005652SQUARE.png",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6131&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Runtime Crimen",
-        "tvg_id": "Runtime Crimen",
-        "tvg_name": "Runtime Crimen",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_crimen_16x9.jpg",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=3527&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Runtime Familia",
-        "tvg_id": "RunTime Familia",
-        "tvg_name": "Runtime Familia",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700004C8_20260127T040120SQUARE.png",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=4647&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Runtime Romance",
-        "tvg_id": "Runtime Romance",
-        "tvg_name": "Runtime Romance",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800004KU_20260804T051244SQUARE.png",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=3056&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Runtime Clásicos",
-        "tvg_id": "RunTime Clásicos",
-        "tvg_name": "Runtime Clásicos",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_clasicos_16x9.jpg",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=3053&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "MyTime Movi Network",
-        "tvg_id": "MyTime Movie Network (Rakuten TV)",
-        "tvg_name": "MyTime Movie Network",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA2200004G5_20260127T040117SQUARE.png",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00500-studiocitypictu-mytimespanish-runtimees/playlist.m3u8?ip=83.50.115.160&ua=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20Chrome%2F133%20Safari%2F537.36&dnt=0&app_bundle=com.ammo.runtime.tv.html5&app_name=Runtime&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&content_episode=&content_season=&content_livestream=0&channel_name=run&network_name=&did=e9efef91879a6d667956dc70155dec35&us_privacy=1NNN&gdpr_consent=0&gdpr=1&lmt=0&device_make=&device_model="
-      },
-      {
-        "name": "Cines Verdi",
-        "tvg_id": "Cines Verdi TV",
-        "tvg_name": "Cines Verdi",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700011AZ_20241022T050514SQUARE.png",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://daiconnect.com/live/hls/tvup/rt-cv/.m3u8?DAdID={{DEVICE_ID}}&USrGDPRC={{CONSENT}}"
-      },
-      {
-        "name": "Cine Feel Good",
-        "tvg_id": "Cine Feel Good",
-        "tvg_name": "FeelGood",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700012RP_20241022T050510SQUARE.png",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://daiconnect.com/live/hls/tvup/rt-fg/.m3u8?DAdID={{DEVICE_ID}}&USrGDPRC={{CONSENT}}"
-      },
-      {
-        "name": "Film&Co",
-        "tvg_id": "filmco",
-        "tvg_name": "Film&Co",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/filmco_-_logo_y_fondo_0.jpg",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=5625&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Sangre Fría",
-        "tvg_id": "Sangre Fría",
-        "tvg_name": "Sangre Fría",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/f5457ac0-sangre_fria_1920x1080_0.jpg",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6130&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Sundance TV (Spain)",
-        "tvg_id": "SundanceTV.es@SD",
-        "tvg_name": "",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png",
-        "group": "Films",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd"
-      }
-    ],
-    "Shows": [
-      {
-        "name": "Sony One Series Comedia",
-        "tvg_id": "Sony One Series Comedia",
-        "tvg_name": "",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-seriescomedia_cuadrado.jpg",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-831-ES-SONYONESERIESCOMEDIA-LG_ES/playlist.m3u8"
-      },
-      {
-        "name": "Sony One Éxitos",
-        "tvg_id": "Sony One Éxitos",
-        "tvg_name": "",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-exitos_cuadrado.jpg",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/playlist.m3u8"
-      },
-      {
-        "name": "Sony One The Blacklist",
-        "tvg_id": "Sony One The Blacklist",
-        "tvg_name": "",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-blacklist_cuadrado.jpg",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/playlist.m3u8"
-      },
-      {
-        "name": "Runtime Series",
-        "tvg_id": "Runtime Series",
-        "tvg_name": "Runtime Series",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_series_16x9_0.jpg",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6132&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Águila Roja",
-        "tvg_id": "/esaguila-roja",
-        "tvg_name": "Águila Roja",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500005BP_20250610T010520SQUARE.png",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=15230&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=es&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Ana y los 7",
-        "tvg_id": "ana-y-los-7",
-        "tvg_name": "Ana y los 7",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_ana_y_los_7_16x9_v2.jpg",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=2722&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Curro Jiménez",
-        "tvg_id": "curro-jimenez",
-        "tvg_name": "Curro Jiménez",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_curro_jimenez_16x9_v2.jpg",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=3435&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Rebelde",
-        "tvg_id": "rebelde",
-        "tvg_name": "Rebelde",
-        "logo": "https://img.static-ottera.com/prod/run/linear_channel/logo/QAzPD4zniCaQPONpwXrDlvNnYTRwTbefD50G-nf9KhM.jpg",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16402&coppa=0&is_lat=0&dnt=0&td=6&us_privacy=1NNN&delivery_type=fast&did=&ifa_type=dpid&app_bundle=com.ammo.runtime.tv.html5&app_store_url=https%3A%2F%2Fhtml5.runtime.tv%2F&app_domain=runtime.tv&app_name=Runtime&custom_targeting=html5&delivery_partner=internal&custom_4=internal&player_height=720&player_width=1280&content_channel=Runtime&content_network=Runtime&content_language=en&content_cat=IAB1-5%2CIAB1-7&partner_domain=runtime.tv&content_dist_name=internal&device_make=&device_model=&device_os=html5&device_language=en&preferred_language=EN&gdpr=1&custom_12=0&custom_15=en&custom_16=EN&custom_17=en&country=es&country_region=catalonia&postal_code=08950&gender=not_specified&yob=0&consent=0&livestream=1&custom_param_0=&custom_param_1=tablet&custom_param_2=&custom_param_3=&custom_param_4=internal&custom_param_5=html5"
-      },
-      {
-        "name": "Los Asesinatos de Midsomer",
-        "tvg_id": "LosAsesinatosdeMidsomer.us@Spain",
-        "tvg_name": "Los Asesinatos de Midsomer",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES80000246_20260811T161506SQUARE.png",
-        "group": "Shows",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8"
       }
     ],
     "Int. Europa": [
@@ -1272,15 +928,6 @@
         "group": "Int. Europa",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8"
-      },
-      {
-        "name": "TRT Haber Turquía",
-        "tvg_id": "",
-        "tvg_name": "TRT Haber Turquía",
-        "logo": "https://graph.facebook.com/trthaber/picture?width=200&height=200",
-        "group": "Int. Europa",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
       }
     ],
     "Musicales": [
@@ -2397,6 +2044,15 @@
         "url": "https://jmp2.uk/plu-65b91e530d9ab40008340d8d.m3u8"
       },
       {
+        "name": "Ana y los 7",
+        "tvg_id": "5f1acce7f17797000718f9be",
+        "tvg_name": "Ana y los 7",
+        "logo": "https://images.pluto.tv/channels/5f1acce7f17797000718f9be/colorLogoPNG.png",
+        "group": "Series",
+        "source": "https://m3u.work/YawDD3.m3u",
+        "url": "https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8"
+      },
+      {
         "name": "BBC Series",
         "tvg_id": "60dafb9a0df1ba000758d37b",
         "tvg_name": "BBC Series",
@@ -2404,6 +2060,15 @@
         "group": "Series",
         "source": "https://m3u.work/YawDD3.m3u",
         "url": "https://jmp2.uk/plu-60dafb9a0df1ba000758d37b.m3u8"
+      },
+      {
+        "name": "Curro Jiménez",
+        "tvg_id": "5f1acd36779de70007a680d1",
+        "tvg_name": "Curro Jiménez",
+        "logo": "https://images.pluto.tv/channels/5f1acd36779de70007a680d1/colorLogoPNG.png",
+        "group": "Series",
+        "source": "https://m3u.work/YawDD3.m3u",
+        "url": "https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8"
       },
       {
         "name": "Embrujadas",
@@ -2469,6 +2134,15 @@
         "url": "https://jmp2.uk/plu-65dded6966eec80008947157.m3u8"
       },
       {
+        "name": "Águila Roja",
+        "tvg_id": "6812206e1b3e3be031a5c363",
+        "tvg_name": "Águila Roja",
+        "logo": "https://images.pluto.tv/channels/6812206e1b3e3be031a5c363/colorLogoPNG_1754647874286.png",
+        "group": "Series",
+        "source": "https://m3u.work/YawDD3.m3u",
+        "url": "https://jmp2.uk/plu-6812206e1b3e3be031a5c363.m3u8"
+      },
+      {
         "name": "Los Mosqueteros",
         "tvg_id": "67c7249be979b84e78ca43ff",
         "tvg_name": "Los Mosqueteros",
@@ -2512,6 +2186,15 @@
         "group": "Series",
         "source": "https://m3u.work/YawDD3.m3u",
         "url": "https://jmp2.uk/plu-60d3574e97f10800078455de.m3u8"
+      },
+      {
+        "name": "Rebelde",
+        "tvg_id": "6a9a8fbd8cc64f2b2b40c83c",
+        "tvg_name": "Rebelde",
+        "logo": "https://images.pluto.tv/channels/6a9a8fbd8cc64f2b2b40c83c/colorLogoPNG_1789113326784.png",
+        "group": "Series",
+        "source": "https://m3u.work/YawDD3.m3u",
+        "url": "https://jmp2.uk/plu-6a9a8fbd8cc64f2b2b40c83c.m3u8"
       },
       {
         "name": "AnimeVisión",
@@ -2748,6 +2431,15 @@
         "group": "Ciencia Ficción",
         "source": "https://m3u.work/YawDD3.m3u",
         "url": "https://jmp2.uk/plu-6964d2179ba4ac18051a18ce.m3u8"
+      },
+      {
+        "name": "Los Asesinatos de Midsomer",
+        "tvg_id": "5f1aca8310a30e00074fab92",
+        "tvg_name": "Los Asesinatos de Midsomer",
+        "logo": "https://images.pluto.tv/channels/5f1aca8310a30e00074fab92/colorLogoPNG.png",
+        "group": "Ciencia Ficción",
+        "source": "https://m3u.work/YawDD3.m3u",
+        "url": "https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8"
       },
       {
         "name": "Los misterios de Murdoch",
@@ -5727,6 +5419,15 @@
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-650b5bb3f4b2d9579946a500/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
       },
       {
+        "name": "MyTime Movie Network",
+        "tvg_id": "643054b1fc3be59477853717-64487696af92c31f4a190bc4",
+        "tvg_name": "MyTime Movie Network",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/eb43f8a1-fb9e-4a1b-b0db-0d720db95f66/MT_PLEX_1500x1000_SPAIN_WHITE_-_Sam_Abraham.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-64487696af92c31f4a190bc4/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
         "name": "Naturaleza",
         "tvg_id": "643054b1fc3be59477853717-666e2178d91d13cb4c8cbb75",
         "tvg_name": "Naturaleza",
@@ -5869,6 +5570,15 @@
         "group": "Spain",
         "source": "https://m3u.work/hJiHE3ad.m3u",
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-63ec0b739866d8d2120ac759/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
+        "name": "Pitufo TV",
+        "tvg_id": "643054b1fc3be59477853717-639ba57d3f4612cc150a5723",
+        "tvg_name": "Pitufo TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/352d158b-9349-41a8-a273-af1eea090ce6/pitufotv_logo_dark_-_Jordan_Warkol.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-639ba57d3f4612cc150a5723/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
       },
       {
         "name": "Platos Sucios",
@@ -6015,6 +5725,15 @@
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6470477fe536e0faaf10be9d/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
       },
       {
+        "name": "Runtime Acción",
+        "tvg_id": "643054b1fc3be59477853717-668420c2cd6f1d3940941157",
+        "tvg_name": "Runtime Acción",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/39d2ddfb-c83e-4dbd-85dd-748e951f3c1b/Runtime_ES_Accion_Dark_Mode_Logordx.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-668420c2cd6f1d3940941157/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
         "name": "Runtime Ana y los 7",
         "tvg_id": "643054b1fc3be59477853717-66841fb8702b9db9f817725a",
         "tvg_name": "Runtime Ana y los 7",
@@ -6024,6 +5743,60 @@
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841fb8702b9db9f817725a/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
       },
       {
+        "name": "Runtime Clásicos",
+        "tvg_id": "643054b1fc3be59477853717-66841b30702b9db9f8177258",
+        "tvg_name": "Runtime Clásicos",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8019022a-2401-4d51-990c-fdf0f5ac1f54/Runtime_ES_Clasicos_Dark_Mode_Logordx.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841b30702b9db9f8177258/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
+        "name": "Runtime Comedia",
+        "tvg_id": "643054b1fc3be59477853717-66841966702b9db9f8177256",
+        "tvg_name": "Runtime Comedia",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/05de98ea-6a31-46f4-9b8e-07c344d66510/Runtime_ES_Comedia_Dark_Mode_Logordx.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841966702b9db9f8177256/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
+        "name": "Runtime Crimen",
+        "tvg_id": "643054b1fc3be59477853717-66840a26cd6f1d3940941155",
+        "tvg_name": "Runtime Crimen",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/54114614-0221-4487-bcae-168f29eb082f/Runtime_ES_Crimen_Dark_Mode_Logordx.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840a26cd6f1d3940941155/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
+        "name": "Runtime Familia",
+        "tvg_id": "643054b1fc3be59477853717-66840486cd6f1d3940941151",
+        "tvg_name": "Runtime Familia",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c0981fcf-6369-4c85-9a6e-09413be0911d/Runtime_ES_Familia_Attribution_Logordx.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840486cd6f1d3940941151/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
+        "name": "Runtime Romance",
+        "tvg_id": "643054b1fc3be59477853717-668402fa702b9db9f8177254",
+        "tvg_name": "Runtime Romance",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/de846d7d-8bcd-4d63-876f-5b15c3368f9a/Runtime_BR_Romance_Dark_Mode_Logordx.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-668402fa702b9db9f8177254/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
+        "name": "Runtime Series",
+        "tvg_id": "643054b1fc3be59477853717-6684011fcd6f1d394094114d",
+        "tvg_name": "Runtime Series",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/077da4d3-b10f-4487-8765-3806a693f8fd/Runtime_ES_Series_Dark_Mode_Logordx.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6684011fcd6f1d394094114d/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
         "name": "Runtime Thriller",
         "tvg_id": "643054b1fc3be59477853717-6683fcdf702b9db9f8177252",
         "tvg_name": "Runtime Thriller",
@@ -6031,6 +5804,15 @@
         "group": "Spain",
         "source": "https://m3u.work/hJiHE3ad.m3u",
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6683fcdf702b9db9f8177252/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
+      },
+      {
+        "name": "Sangre Fría",
+        "tvg_id": "643054b1fc3be59477853717-66842aa2cd6f1d3940941159",
+        "tvg_name": "Sangre Fría",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/2a8afd09-cee5-42af-aa6f-ddb9918abd19/Sangre_Fria_Dark_Mode_Logordx.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66842aa2cd6f1d3940941159/?X-Plex-Token=zfTTykcamzPiVsvw6Eny"
       },
       {
         "name": "Shark Tank",
@@ -7085,6 +6867,15 @@
         "group": "Niños",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES5000001CS"
+      },
+      {
+        "name": "Pocoyó",
+        "tvg_id": "ESBC3900004ED",
+        "tvg_name": "Pocoyó",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20250211T014050SQUARE.png",
+        "group": "Niños",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ESBC3900004ED"
       },
       {
         "name": "Mr Bean Animated",
