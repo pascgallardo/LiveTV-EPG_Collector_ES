@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16T19:37:01+01:00",
+  "date": "2026-12-17T15:49:29+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -174,10 +174,10 @@
         "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8"
       },
       {
-        "name": "RNE para todos",
-        "tvg_id": "RNEparatodos.es@SD",
+        "name": "RNE Accesible",
+        "tvg_id": "RNE.TV",
         "tvg_name": "RNE Accesible",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rneparatodos_cuadrado.jpg",
+        "logo": "https://graph.facebook.com/radionacionalrne/picture?width=200&height=200",
         "group": "Generalistas",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8"
@@ -486,33 +486,6 @@
         "group": "Deportivos",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]"
-      },
-      {
-        "name": "Vinx TV",
-        "tvg_id": "Vinx.TV",
-        "tvg_name": "Vinx TV",
-        "logo": "https://graph.facebook.com/VinxTV/picture?width=200&height=200",
-        "group": "Deportivos",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://live.enfoque.media:5443/live/streams/vinxtv.m3u8"
-      },
-      {
-        "name": "Real Madrid TV",
-        "tvg_id": "RMTV.TV",
-        "tvg_name": "Real Madrid TV",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/realmadridtv_cuadrado.jpg",
-        "group": "Deportivos",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
-      },
-      {
-        "name": "Top Barça",
-        "tvg_id": "Top_Barça.TV",
-        "tvg_name": "Top Barça",
-        "logo": "https://graph.facebook.com/fcbarcelona/picture?width=200&height=200",
-        "group": "Deportivos",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://amg17560-fcb-amg17560c3-lg-es-11383.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcacatala-lges/playlist.m3u8"
       }
     ],
     "Cocina": [
@@ -780,6 +753,15 @@
         "url": "https://jmp2.uk/stvp-ES12000024R"
       },
       {
+        "name": "La Fiebre del Jade",
+        "tvg_id": "ES1600002QL",
+        "tvg_name": "La Fiebre del Jade",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600002QL_20250923T011551SQUARE.png",
+        "group": "Documentales",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES1600002QL"
+      },
+      {
         "name": "Mayday: Catástrofe Aérea",
         "tvg_id": "ES2800002MM",
         "tvg_name": "Mayday: Catástrofe Aérea",
@@ -908,6 +890,62 @@
         "group": "Films",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13958&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_sp&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1"
+      },
+      {
+        "name": "Sony One Hits Comedia",
+        "tvg_id": "Sony One Hits Comedia",
+        "tvg_name": "",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-hitscomedia_cuadrado.jpg",
+        "group": "Films",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8"
+      },
+      {
+        "name": "Sony One Hits Acción",
+        "tvg_id": "Sony One Hits Acción",
+        "tvg_name": "",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-hitsaccion_cuadrado.jpg",
+        "group": "Films",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/playlist.m3u8"
+      },
+      {
+        "name": "Movisphere",
+        "tvg_id": "ES4200001MR",
+        "tvg_name": "",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/moviesphere_cuadrado.jpg",
+        "group": "Films",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://amg00353-amg00353c71-lg-es-10828.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatetvfast-moviespherespain-lges/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]"
+      }
+    ],
+    "Shows": [
+      {
+        "name": "Sony One Series Comedia",
+        "tvg_id": "Sony One Series Comedia",
+        "tvg_name": "",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-seriescomedia_cuadrado.jpg",
+        "group": "Shows",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-831-ES-SONYONESERIESCOMEDIA-LG_ES/playlist.m3u8"
+      },
+      {
+        "name": "Sony One Éxitos",
+        "tvg_id": "Sony One Éxitos",
+        "tvg_name": "",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-exitos_cuadrado.jpg",
+        "group": "Shows",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/playlist.m3u8"
+      },
+      {
+        "name": "Sony One The Blacklist",
+        "tvg_id": "Sony One The Blacklist",
+        "tvg_name": "",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/sonyone-blacklist_cuadrado.jpg",
+        "group": "Shows",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/playlist.m3u8"
       }
     ],
     "Int. Europa": [
@@ -2765,15 +2803,6 @@
         "group": "Entretenimiento",
         "source": "https://m3u.work/YawDD3.m3u",
         "url": "https://jmp2.uk/plu-6335a6b6e6f7a600076e589e.m3u8"
-      },
-      {
-        "name": "La fiebre del Jade",
-        "tvg_id": "65254e8d81f9420008342cee",
-        "tvg_name": "La fiebre del Jade",
-        "logo": "https://images.pluto.tv/channels/65254e8d81f9420008342cee/colorLogoPNG.png",
-        "group": "Entretenimiento",
-        "source": "https://m3u.work/YawDD3.m3u",
-        "url": "https://jmp2.uk/plu-65254e8d81f9420008342cee.m3u8"
       },
       {
         "name": "COPS",
@@ -6780,6 +6809,15 @@
         "group": "Deporte",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES3400002PY"
+      },
+      {
+        "name": "Real Madrid TV",
+        "tvg_id": "ES3500003JZ",
+        "tvg_name": "Real Madrid TV",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3500003JZ_20261124T072712SQUARE.png",
+        "group": "Deporte",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES3500003JZ"
       }
     ],
     "Crimen": [
