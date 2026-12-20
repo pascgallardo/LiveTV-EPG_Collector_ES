@@ -6,6 +6,12 @@ URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/la1_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
+Name: La 1 (1080p)
+TvgID: La 1 HD
+URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
+Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/la1_cuadrado2.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
 Name: La 2
 TvgID: La 2
 TvgName: La 2
@@ -41,6 +47,12 @@ URL: https://live.s2l.workers.dev/hls/lasexta
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/lasexta_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
+Name: La Septima
+TvgID: La Séptima
+URL: https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
+Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/laseptima_cuadrado.png
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
 Name: Canal Sur Andalucía
 TvgID: Canal Sur Andalucía
 TvgName: Canal Sur Andalucía
@@ -67,6 +79,12 @@ TvgID: Atreseries
 TvgName: Atreseries
 URL: https://live.s2l.workers.dev/hls/atreseries
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/atreseries_cuadrado.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: Atrescine
+TvgID: Atrescine
+URL: http://138.59.177.78:9999/play/a0fv/index.m3u8
+Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/a3cine_amarillo_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Mega
@@ -136,14 +154,14 @@ Name: RNE Accesible
 TvgID: RNE.TV
 TvgName: RNE Accesible
 URL: https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
-Logo: https://graph.facebook.com/radionacionalrne/picture?width=200&height=200
+Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rneaccesible_cuadrado.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: El Toro TV
 TvgID: El Toro TV
 TvgName: El Toro TV
 URL: https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
-Logo: https://graph.facebook.com/eltorotv.es/picture?width=200&height=200
+Logo: https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -259,10 +277,17 @@ Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rtveplayconc
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: RTVE 70 años (RTVE)
-TvgID: RTVE_PopUp2.TV
+TvgID: 70 años
 TvgName: RTVE 70 años (RTVE)
 URL: https://rtvelivestream.rtve.es/eventual/gofast/playm28_main_dvr.m3u8
-Logo: https://graph.facebook.com/rtveplay/picture?width=200&height=200
+Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rtveplay70anos_cuadrado.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: RTVE Navidad (RTVE)
+TvgID: RTVE_PopUp3.TV
+TvgName: RTVE Navidad (RTVE)
+URL: https://rtvelivestream.rtve.es/eventual/gofast/playm25_main_dvr.m3u8
+Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rtveplaynavidad_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: El club de la comedia
@@ -312,13 +337,6 @@ URL: https://live.s2l.workers.dev/hls/flooxer
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/canal_flooxer_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: RTVE Navidad (RTVE)
-TvgID: RTVE_PopUp3.TV
-TvgName: RTVE Navidad (RTVE)
-URL: https://rtvelivestream.rtve.es/eventual/gofast/playm25_main_dvr.m3u8
-Logo: https://graph.facebook.com/rtveplay/picture?width=200&height=200
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 
 Group: Informativos
 Name: 24h
@@ -350,7 +368,7 @@ Name: Radio Nacional RNE
 TvgID: RNE.TV
 TvgName: Radio Nacional RNE
 URL: https://ztnr.rtve.es/ztnr/6982891.m3u8
-Logo: https://graph.facebook.com/radionacionalrne/picture?width=200&height=200
+Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/radionacionalrne_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Radio 5 RNE
@@ -391,12 +409,6 @@ Source: https://m3u.work/OI0Q3l.m3u
 Name: NEW KFOOD
 URL: https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkfood&channel_id=newid_002&mpf=20b11cea-39af1962-ead70781&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=9c61e426-a2cc093a-94e6fa1a-d5bc9396&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.deviceModelNumber=[WEBOS_VERSION]
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/newkfood_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Love Wine
-TvgID: Love Wine
-URL: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01821-lovetvchannels-lovewinespain-lges/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
-Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/lovewine_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Gusto TV
@@ -641,6 +653,12 @@ URL: https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsE
 Logo: https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
+Name: Nickelodeon
+TvgID: Nickelodeon HD
+URL: http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
+Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/nickelodeon_cuadrado.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
 
 Group: Films
 Name: LG 1
@@ -656,6 +674,30 @@ Source: https://m3u.work/OI0Q3l.m3u
 Name: LG 1: Spotlight
 URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=13958&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNT]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_sp&player_height=720&player_width=1280&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/lg1spotlight_cuadrado.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: AMC
+TvgID: AMC HD
+URL: http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
+Logo: https://amcnetworks.es/wp-content/uploads/2014/08/86fe389a-7332-4f94-a6fe-7bdfd11780e7.png
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: AXN
+TvgID: AXN HD
+URL: http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
+Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwtHoN5XOIQ1hz-oF55ZBrNpO5d9lTle6_g96eVUPvA&s
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: Canal Hollywood
+TvgID: Canal Hollywood HD
+URL: http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
+Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTobesoWv_5yzZbCxcPzuvY-G6SkPyNGUYXBV89YAUyIMwno-hzmc_otio&s=10
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: TCM
+TvgID: TCM HD
+URL: http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/a/aa/Tcm_logo_squared.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -684,7 +726,7 @@ Name: TVE Internacional Europa
 TvgID: TVE_INTER.TV
 TvgName: TVE Internacional Europa
 URL: https://rtvelivestream.rtve.es/rtvesec/int/tvei_eu_main_dvr.m3u8
-Logo: https://graph.facebook.com/tveInternacional/picture?width=200&height=200
+Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/tve_internacional_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Star TVE Europa
@@ -692,6 +734,12 @@ TvgID: Star TVE HD
 TvgName: Star TVE Europa
 URL: https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/startve_cuadrado.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: Atreseries Internacional
+TvgID: AtreseriesInternacional.es@SD
+URL: http://45.5.117.57:8999/play/a0gk/index.m3u8
+Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/atreseries_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -737,7 +785,7 @@ Name: Radio 3 RNE España
 TvgID: RNE_Radio3.TV
 TvgName: Radio 3 RNE España
 URL: https://ztnr.rtve.es/ztnr/6982918.m3u8
-Logo: https://graph.facebook.com/radio3/picture?width=200&height=200
+Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/radio3rne_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
@@ -1215,14 +1263,6 @@ Name: Canal Sur Radio Copla
 TvgName: Canal Sur Radio Copla
 URL: https://rtva-live-radio.flumotion.com/rtva/csm.mp3
 Logo: https://d20t7xxbiaeqt9.cloudfront.net/content_cards/4c2a41a0495a4c77ad99529c5c914a7b.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-
-Group: Entertainment;General
-Name: MIXIA TV (720p)
-TvgID: MIXIATV.es@HD
-URL: https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
-Logo: https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 

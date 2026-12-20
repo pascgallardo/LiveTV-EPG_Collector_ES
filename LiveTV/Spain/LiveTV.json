@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19T14:47:23+01:00",
+  "date": "2026-12-20T15:01:10+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -10,6 +10,15 @@
         "group": "Generalistas",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]"
+      },
+      {
+        "name": "La 1 (1080p)",
+        "tvg_id": "La 1 HD",
+        "tvg_name": "",
+        "logo": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/la1_cuadrado2.jpg",
+        "group": "Generalistas",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D"
       },
       {
         "name": "La 2",
@@ -57,6 +66,15 @@
         "url": "https://live.s2l.workers.dev/hls/lasexta"
       },
       {
+        "name": "La Septima",
+        "tvg_id": "La Séptima",
+        "tvg_name": "",
+        "logo": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/laseptima_cuadrado.png",
+        "group": "Generalistas",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd"
+      },
+      {
         "name": "Canal Sur Andalucía",
         "tvg_id": "Canal Sur Andalucía",
         "tvg_name": "Canal Sur Andalucía",
@@ -91,6 +109,15 @@
         "group": "Generalistas",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://live.s2l.workers.dev/hls/atreseries"
+      },
+      {
+        "name": "Atrescine",
+        "tvg_id": "Atrescine",
+        "tvg_name": "",
+        "logo": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/a3cine_amarillo_cuadrado.jpg",
+        "group": "Generalistas",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "http://138.59.177.78:9999/play/a0fv/index.m3u8"
       },
       {
         "name": "Mega",
@@ -177,7 +204,7 @@
         "name": "RNE Accesible",
         "tvg_id": "RNE.TV",
         "tvg_name": "RNE Accesible",
-        "logo": "https://graph.facebook.com/radionacionalrne/picture?width=200&height=200",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rneaccesible_cuadrado.png",
         "group": "Generalistas",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8"
@@ -186,7 +213,7 @@
         "name": "El Toro TV",
         "tvg_id": "El Toro TV",
         "tvg_name": "El Toro TV",
-        "logo": "https://graph.facebook.com/eltorotv.es/picture?width=200&height=200",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
         "group": "Generalistas",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8"
@@ -341,12 +368,21 @@
       },
       {
         "name": "RTVE 70 años (RTVE)",
-        "tvg_id": "RTVE_PopUp2.TV",
+        "tvg_id": "70 años",
         "tvg_name": "RTVE 70 años (RTVE)",
-        "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rtveplay70anos_cuadrado.jpg",
         "group": "Eventuales",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm28_main_dvr.m3u8"
+      },
+      {
+        "name": "RTVE Navidad (RTVE)",
+        "tvg_id": "RTVE_PopUp3.TV",
+        "tvg_name": "RTVE Navidad (RTVE)",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/rtveplaynavidad_cuadrado.jpg",
+        "group": "Eventuales",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm25_main_dvr.m3u8"
       },
       {
         "name": "El club de la comedia",
@@ -410,15 +446,6 @@
         "group": "Eventuales",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://live.s2l.workers.dev/hls/flooxer"
-      },
-      {
-        "name": "RTVE Navidad (RTVE)",
-        "tvg_id": "RTVE_PopUp3.TV",
-        "tvg_name": "RTVE Navidad (RTVE)",
-        "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
-        "group": "Eventuales",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm25_main_dvr.m3u8"
       }
     ],
     "Informativos": [
@@ -462,7 +489,7 @@
         "name": "Radio Nacional RNE",
         "tvg_id": "RNE.TV",
         "tvg_name": "Radio Nacional RNE",
-        "logo": "https://graph.facebook.com/radionacionalrne/picture?width=200&height=200",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/radionacionalrne_cuadrado.jpg",
         "group": "Informativos",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://ztnr.rtve.es/ztnr/6982891.m3u8"
@@ -524,15 +551,6 @@
         "group": "Cocina",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkfood&channel_id=newid_002&mpf=20b11cea-39af1962-ead70781&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=9c61e426-a2cc093a-94e6fa1a-d5bc9396&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.deviceModelNumber=[WEBOS_VERSION]"
-      },
-      {
-        "name": "Love Wine",
-        "tvg_id": "Love Wine",
-        "tvg_name": "",
-        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/lovewine_cuadrado.jpg",
-        "group": "Cocina",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01821-lovetvchannels-lovewinespain-lges/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]"
       },
       {
         "name": "Gusto TV",
@@ -852,6 +870,15 @@
         "group": "Infantiles",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES"
+      },
+      {
+        "name": "Nickelodeon",
+        "tvg_id": "Nickelodeon HD",
+        "tvg_name": "",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/nickelodeon_cuadrado.jpg",
+        "group": "Infantiles",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8"
       }
     ],
     "Films": [
@@ -881,6 +908,42 @@
         "group": "Films",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13958&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNT]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_sp&player_height=720&player_width=1280&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1"
+      },
+      {
+        "name": "AMC",
+        "tvg_id": "AMC HD",
+        "tvg_name": "",
+        "logo": "https://amcnetworks.es/wp-content/uploads/2014/08/86fe389a-7332-4f94-a6fe-7bdfd11780e7.png",
+        "group": "Films",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
+      },
+      {
+        "name": "AXN",
+        "tvg_id": "AXN HD",
+        "tvg_name": "",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwtHoN5XOIQ1hz-oF55ZBrNpO5d9lTle6_g96eVUPvA&s",
+        "group": "Films",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
+      },
+      {
+        "name": "Canal Hollywood",
+        "tvg_id": "Canal Hollywood HD",
+        "tvg_name": "",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTobesoWv_5yzZbCxcPzuvY-G6SkPyNGUYXBV89YAUyIMwno-hzmc_otio&s=10",
+        "group": "Films",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8"
+      },
+      {
+        "name": "TCM",
+        "tvg_id": "TCM HD",
+        "tvg_name": "",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Tcm_logo_squared.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "group": "Films",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8"
       }
     ],
     "Shows": [
@@ -917,7 +980,7 @@
         "name": "TVE Internacional Europa",
         "tvg_id": "TVE_INTER.TV",
         "tvg_name": "TVE Internacional Europa",
-        "logo": "https://graph.facebook.com/tveInternacional/picture?width=200&height=200",
+        "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/tve_internacional_cuadrado.jpg",
         "group": "Int. Europa",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://rtvelivestream.rtve.es/rtvesec/int/tvei_eu_main_dvr.m3u8"
@@ -930,6 +993,15 @@
         "group": "Int. Europa",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8"
+      },
+      {
+        "name": "Atreseries Internacional",
+        "tvg_id": "AtreseriesInternacional.es@SD",
+        "tvg_name": "",
+        "logo": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/atreseries_cuadrado.jpg",
+        "group": "Int. Europa",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "http://45.5.117.57:8999/play/a0gk/index.m3u8"
       }
     ],
     "Musicales": [
@@ -991,7 +1063,7 @@
         "name": "Radio 3 RNE España",
         "tvg_id": "RNE_Radio3.TV",
         "tvg_name": "Radio 3 RNE España",
-        "logo": "https://graph.facebook.com/radio3/picture?width=200&height=200",
+        "logo": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/radio3rne_cuadrado.jpg",
         "group": "Musicales",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://ztnr.rtve.es/ztnr/6982918.m3u8"
@@ -1660,17 +1732,6 @@
         "group": "Radio_Andalucía",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://rtva-live-radio.flumotion.com/rtva/csm.mp3"
-      }
-    ],
-    "Entertainment;General": [
-      {
-        "name": "MIXIA TV (720p)",
-        "tvg_id": "MIXIATV.es@HD",
-        "tvg_name": "",
-        "logo": "https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png",
-        "group": "Entertainment;General",
-        "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "https://51-170-59-73.sslip.io/tv/mixiatv.m3u8"
       }
     ],
     "Nuevo en Pluto TV": [
