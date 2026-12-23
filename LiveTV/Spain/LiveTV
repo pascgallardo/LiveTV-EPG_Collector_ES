@@ -804,7 +804,7 @@
     "tvg_id": "Nickelodeon HD",
     "tvg_name": "",
     "type": "Infantiles",
-    "url": "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
     "img": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/nickelodeon_cuadrado.jpg"
   },
   {
@@ -836,7 +836,7 @@
     "tvg_id": "AMC HD",
     "tvg_name": "",
     "type": "Films",
-    "url": "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
     "img": "https://amcnetworks.es/wp-content/uploads/2014/08/86fe389a-7332-4f94-a6fe-7bdfd11780e7.png"
   },
   {
@@ -844,7 +844,7 @@
     "tvg_id": "AXN HD",
     "tvg_name": "",
     "type": "Films",
-    "url": "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwtHoN5XOIQ1hz-oF55ZBrNpO5d9lTle6_g96eVUPvA&s"
   },
   {
@@ -852,7 +852,7 @@
     "tvg_id": "Canal Hollywood HD",
     "tvg_name": "",
     "type": "Films",
-    "url": "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTobesoWv_5yzZbCxcPzuvY-G6SkPyNGUYXBV89YAUyIMwno-hzmc_otio&s=10"
   },
   {
@@ -860,7 +860,7 @@
     "tvg_id": "TCM HD",
     "tvg_name": "",
     "type": "Films",
-    "url": "http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Tcm_logo_squared.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
   },
   {
@@ -958,6 +958,14 @@
     "type": "Int. Europa",
     "url": "https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8",
     "img": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/startve_cuadrado.jpg"
+  },
+  {
+    "name": "Antena 3 Internacional",
+    "tvg_id": "Antena3Internacional.es@SD",
+    "tvg_name": "",
+    "type": "Int. Europa",
+    "url": "http://138.59.177.78:9999/play/a08q/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png"
   },
   {
     "name": "Atreseries Internacional",

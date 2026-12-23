@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22T16:30:42+01:00",
+  "date": "2026-12-23T16:27:32+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -923,7 +923,7 @@
         "logo": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/nickelodeon_cuadrado.jpg",
         "group": "Infantiles",
         "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8"
       }
     ],
     "Films": [
@@ -961,7 +961,7 @@
         "logo": "https://amcnetworks.es/wp-content/uploads/2014/08/86fe389a-7332-4f94-a6fe-7bdfd11780e7.png",
         "group": "Films",
         "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
       },
       {
         "name": "AXN",
@@ -970,7 +970,7 @@
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwtHoN5XOIQ1hz-oF55ZBrNpO5d9lTle6_g96eVUPvA&s",
         "group": "Films",
         "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
       },
       {
         "name": "Canal Hollywood",
@@ -979,7 +979,7 @@
         "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTobesoWv_5yzZbCxcPzuvY-G6SkPyNGUYXBV89YAUyIMwno-hzmc_otio&s=10",
         "group": "Films",
         "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8"
       },
       {
         "name": "TCM",
@@ -988,7 +988,7 @@
         "logo": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Tcm_logo_squared.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
         "group": "Films",
         "source": "https://m3u.work/OI0Q3l.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8"
       },
       {
         "name": "Calle 13 Universal",
@@ -1101,6 +1101,15 @@
         "group": "Int. Europa",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8"
+      },
+      {
+        "name": "Antena 3 Internacional",
+        "tvg_id": "Antena3Internacional.es@SD",
+        "tvg_name": "",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png",
+        "group": "Int. Europa",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "http://138.59.177.78:9999/play/a08q/index.m3u8"
       },
       {
         "name": "Atreseries Internacional",
