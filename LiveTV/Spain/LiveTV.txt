@@ -585,6 +585,20 @@ URL: https://jmp2.uk/stvp-ES12000024R
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES12000024R_20261026T043153SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
+Name: Ice Pilots
+TvgID: ES24000028L
+TvgName: Ice Pilots
+URL: https://jmp2.uk/stvp-ES24000028L
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES24000028L_20251111T011935SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: La Fiebre del Jade
+TvgID: ES1600002QL
+TvgName: La Fiebre del Jade
+URL: https://jmp2.uk/stvp-ES1600002QL
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600002QL_20250923T011551SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
 Name: Mayday: Catástrofe Aérea
 TvgID: ES2800002MM
 TvgName: Mayday: Catástrofe Aérea
@@ -2277,25 +2291,11 @@ URL: https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
 Logo: https://images.pluto.tv/channels/60e45687313c5f0007bc8e94/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
-Name: Ice Pilots
-TvgID: 61b9edc4a4ca6100070bb407
-TvgName: Ice Pilots
-URL: https://jmp2.uk/plu-61b9edc4a4ca6100070bb407.m3u8
-Logo: https://images.pluto.tv/channels/61b9edc4a4ca6100070bb407/colorLogoPNG.png
-Source: https://m3u.work/YawDD3.m3u
---------------------------------------------------
 Name: Cazasubastas
 TvgID: 6335a6b6e6f7a600076e589e
 TvgName: Cazasubastas
 URL: https://jmp2.uk/plu-6335a6b6e6f7a600076e589e.m3u8
 Logo: https://images.pluto.tv/channels/6335a6b6e6f7a600076e589e/colorLogoPNG.png
-Source: https://m3u.work/YawDD3.m3u
---------------------------------------------------
-Name: La fiebre del Jade
-TvgID: 65254e8d81f9420008342cee
-TvgName: La fiebre del Jade
-URL: https://jmp2.uk/plu-65254e8d81f9420008342cee.m3u8
-Logo: https://images.pluto.tv/channels/65254e8d81f9420008342cee/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: COPS

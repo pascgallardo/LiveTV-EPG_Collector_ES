@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23T16:27:32+01:00",
+  "date": "2026-12-24T16:21:11+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -787,6 +787,24 @@
         "group": "Documentales",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES12000024R"
+      },
+      {
+        "name": "Ice Pilots",
+        "tvg_id": "ES24000028L",
+        "tvg_name": "Ice Pilots",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES24000028L_20251111T011935SQUARE.png",
+        "group": "Documentales",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES24000028L"
+      },
+      {
+        "name": "La Fiebre del Jade",
+        "tvg_id": "ES1600002QL",
+        "tvg_name": "La Fiebre del Jade",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600002QL_20250923T011551SQUARE.png",
+        "group": "Documentales",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES1600002QL"
       },
       {
         "name": "Mayday: Catástrofe Aérea",
@@ -3093,15 +3111,6 @@
         "url": "https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8"
       },
       {
-        "name": "Ice Pilots",
-        "tvg_id": "61b9edc4a4ca6100070bb407",
-        "tvg_name": "Ice Pilots",
-        "logo": "https://images.pluto.tv/channels/61b9edc4a4ca6100070bb407/colorLogoPNG.png",
-        "group": "Entretenimiento",
-        "source": "https://m3u.work/YawDD3.m3u",
-        "url": "https://jmp2.uk/plu-61b9edc4a4ca6100070bb407.m3u8"
-      },
-      {
         "name": "Cazasubastas",
         "tvg_id": "6335a6b6e6f7a600076e589e",
         "tvg_name": "Cazasubastas",
@@ -3109,15 +3118,6 @@
         "group": "Entretenimiento",
         "source": "https://m3u.work/YawDD3.m3u",
         "url": "https://jmp2.uk/plu-6335a6b6e6f7a600076e589e.m3u8"
-      },
-      {
-        "name": "La fiebre del Jade",
-        "tvg_id": "65254e8d81f9420008342cee",
-        "tvg_name": "La fiebre del Jade",
-        "logo": "https://images.pluto.tv/channels/65254e8d81f9420008342cee/colorLogoPNG.png",
-        "group": "Entretenimiento",
-        "source": "https://m3u.work/YawDD3.m3u",
-        "url": "https://jmp2.uk/plu-65254e8d81f9420008342cee.m3u8"
       },
       {
         "name": "COPS",
