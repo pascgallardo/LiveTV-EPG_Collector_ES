@@ -34,12 +34,6 @@ URL: https://live.s2l.workers.dev/hls/telecinco
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/telecinco_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: La Sexta
-TvgID: La Sexta HD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
-Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/lasexta_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 Name: La Septima
 TvgID: La Séptima
 URL: https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
@@ -53,23 +47,11 @@ URL: https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/canalsurandalucia_verde_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: Neox
-TvgID: Neox
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
-Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/neox_amarillo_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 Name: Nova
 TvgID: Nova
 TvgName: Nova
 URL: https://live.s2l.workers.dev/hls/nova
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/nova_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Nova (Spain) (1080p)
-TvgID: Nova.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8
-Logo: https://i.imgur.com/Vx1F4o5.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Atreseries
@@ -90,12 +72,6 @@ TvgID: Mega
 TvgName: Mega
 URL: https://live.s2l.workers.dev/hls/mega
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/mega_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Mega (Spain) (1080p)
-TvgID: Mega.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
-Logo: https://i.imgur.com/Udrt2eK.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Divinity
@@ -119,23 +95,11 @@ URL: https://live.s2l.workers.dev/hls/energy
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/energy_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: Energy (Spain) (1080p)
-TvgID: Energy.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 Name: Be Mad
 TvgID: Be Mad
 TvgName: Be MAD
 URL: https://live.s2l.workers.dev/hls/bemad
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/bemad_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Be Mad (720p)
-TvgID: BeMad.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BeMad_2022_Logo.svg/960px-BeMad_2022_Logo.svg.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: BOM Cine
@@ -159,23 +123,11 @@ URL: https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 Logo: https://pbs.twimg.com/profile_images/2007038154994294784/NqJe7hvI_200x200.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: VinTV (720p)
-TvgID: VinTV.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 Name: TRECE
 TvgID: TRECE
 TvgName: TRECE
 URL: https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/trece_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: DKISS
-TvgID: DKISS
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
-Logo: https://www.dkiss.es/wp-content/uploads/dkiss.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Generalistas",DMAX
@@ -461,18 +413,6 @@ Source: https://m3u.work/ICEQGPH.m3u
 --------------------------------------------------
 
 Group: Documentales
-Name: AMC Break
-TvgID: AMC Break
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
-Logo: https://telegerena.es/wp-content/uploads/2023/08/amc-break.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: AMC Living (1080p)
-TvgID: AMCLiving.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
-Logo: https://i.ibb.co/VRP6BnZ/AMC-Living.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 Name: Inglés Total
 TvgID: Inglés Total
 URL: https://daiconnect.com/live/hls/tvup/lg-inglestotal/.m3u8?DID=[DEVICE_ID]&DAdID=[IFA]&DAdIDT=[IFA_TYPE]&ULAdT=[LMT]&UDNS=[DNS]&UUA=[UA]&UIP=[IP]&UGDPR=[GDPR]&USrGDPRC=[GDPR_CONSENT]&Ucntr=[COUNTRY]&UPP=[US_PRIVACY]&ApStURL=[APP_STOREURL]&ApBdl=[APP_BUNDLE]&ApNm=[APP_NAME]&ApV=[APP_VERSION]&DT=[DEVICE_TYPE]&DMk=[DEVICE_MAKE]&DMdl=[DEVICE_MODEL]&VwSz=[VIEWSIZE]&FCK=[FCK]&ads.givn=[NONCE]
@@ -483,12 +423,6 @@ Name: Historia
 TvgID: Historia
 URL: https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/historia_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Historia HD (576p)
-TvgID: Historia.es@HD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
-Logo: https://i.imgur.com/VUy8xIG.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Love The Planet
@@ -620,6 +554,13 @@ URL: https://jmp2.uk/stvp-ESBA330004121
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA330004121_20241022T051202SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
+Name: Space Live
+TvgID: ES7000088K
+TvgName: Space Live
+URL: https://jmp2.uk/stvp-ES7000088K
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000088K_20260901T054146SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
 Name: Historia y Vida
 TvgID: ES12000024R
 TvgName: Historia y Vida
@@ -678,12 +619,6 @@ URL: https://live.s2l.workers.dev/hls/boing
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/boing_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: Boing (Spain) (720p)
-TvgID: Boing.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8
-Logo: https://i.imgur.com/nUYuCAP.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 Name: Kidz
 TvgID: Kidz
 TvgName: Canal Kidz
@@ -723,12 +658,6 @@ URL: https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsE
 Logo: https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: Nickelodeon
-TvgID: Nickelodeon HD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
-Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/nickelodeon_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
 
 Group: Films
 Name: LG 1
@@ -744,66 +673,6 @@ Source: https://m3u.work/OI0Q3l.m3u
 Name: LG 1: Spotlight
 URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=13958&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNT]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_sp&player_height=720&player_width=1280&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/lg1spotlight_cuadrado.jpg
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: AMC Europe Spain (1080p)
-TvgID: AMCEurope.uk@Spain
-URL: http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: AXN
-TvgID: AXN HD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
-Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwtHoN5XOIQ1hz-oF55ZBrNpO5d9lTle6_g96eVUPvA&s
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Canal Hollywood
-TvgID: Canal Hollywood HD
-URL: http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
-Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTobesoWv_5yzZbCxcPzuvY-G6SkPyNGUYXBV89YAUyIMwno-hzmc_otio&s=10
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: TCM
-TvgID: TCM HD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/a/aa/Tcm_logo_squared.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Calle 13 Universal
-TvgID: Calle 13 HD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8
-Logo: https://mir-s3-cdn-cf.behance.net/projects/404/9a454495714997.Y3JvcCw5NTcsNzQ5LDg1Niw4Mg.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Star Channel
-TvgID: STAR Channel HD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8
-Logo: https://yt3.googleusercontent.com/BBwP4skchjZ6tB_Xe6fSAgs-jrzAQBXi27bmzdqWgo_eeLRiDGzupIAwz5-f17wNEOdac6L6Cw=s900-c-k-c0x00ffffff-no-rj
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Syfy
-TvgID: SciFi HD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8
-Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRto_6eK6JCskkukRZPVZS4rMbRV5KC5hnrkfEDXzG50k_YitIoxSCJKoU&s=10
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Somos (720p)
-TvgID: Somos.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
-Logo: https://i.imgur.com/xAyOKCB.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: Warner TV (Spain) (720p)
-TvgID: WarnerTV.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
-Logo: https://i.imgur.com/QtGQR0c.png
-Source: https://m3u.work/OI0Q3l.m3u
---------------------------------------------------
-Name: XTRM (1080p)
-TvgID: XTRM.es@SD
-URL: http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Acción+
@@ -2477,13 +2346,6 @@ URL: https://jmp2.uk/plu-6335a6b6e6f7a600076e589e.m3u8
 Logo: https://images.pluto.tv/channels/6335a6b6e6f7a600076e589e/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
-Name: La fiebre del Jade
-TvgID: 65254e8d81f9420008342cee
-TvgName: La fiebre del Jade
-URL: https://jmp2.uk/plu-65254e8d81f9420008342cee.m3u8
-Logo: https://images.pluto.tv/channels/65254e8d81f9420008342cee/colorLogoPNG.png
-Source: https://m3u.work/YawDD3.m3u
---------------------------------------------------
 Name: COPS
 TvgID: 6554bd45aa9ffb00088e5589
 TvgName: COPS
@@ -3302,13 +3164,6 @@ TvgID: 61cd7b49543066000713b620
 TvgName: Pluto TV Historia
 URL: https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
 Logo: https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png
-Source: https://m3u.work/YawDD3.m3u
---------------------------------------------------
-Name: Space Live
-TvgID: 69b3db5d61e8e298254c7108
-TvgName: Space Live
-URL: https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8
-Logo: https://images.pluto.tv/channels/69b3db5d61e8e298254c7108/colorLogoPNG_1775061733929.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Cenando con Pablo
@@ -4430,6 +4285,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6470495
 Logo: https://provider-static.plex.tv/epg/cms/production/a3d02bc9-13e3-4263-aff8-6a8512501b80/1500x1500_Just_for_laughs_CARLOS_PACHECO.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: La Fiebre del Jade
+TvgID: 643054b1fc3be59477853717-666e1af3d91d13cb4c8cbb6d
+TvgName: La Fiebre del Jade
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e1af3d91d13cb4c8cbb6d/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/fd21a845-1ffb-443d-91de-35d2dc3cb12c/channel_logo_1500x1000_light.png.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Legacy
 TvgID: 643054b1fc3be59477853717-69bb1f002028859eafc637e1
 TvgName: Legacy
@@ -5116,13 +4978,6 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-685f25c
 Logo: https://provider-static.plex.tv/epg/cms/production/c999a045-74ef-4a8d-991f-26b2867d00ef/TodoDrama_WHITERDX.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
-Name: Todo Novelas
-TvgID: 643054b1fc3be59477853717-6490e59918a55242eea95995
-TvgName: Todo Novelas
-URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6490e59918a55242eea95995/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
-Logo: https://provider-static.plex.tv/epg/cms/production/0e0759ed-8180-46e7-8fe9-cbc7fa4afbf3/TODO_NOVELAS_-_Logo_1500x1000.png
-Source: https://m3u.work/hJiHE3ad.m3u
---------------------------------------------------
 Name: Toon Goggles
 TvgID: 643054b1fc3be59477853717-5eea605574085f0040ddc794
 TvgName: Toon Goggles
@@ -5756,6 +5611,13 @@ TvgID: ES2900003S3
 TvgName: Piel Salvaje
 URL: https://jmp2.uk/stvp-ES2900003S3
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2900003S3_20251111T011943SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: Todo Novelas
+TvgID: ESBC43000013T
+TvgName: Todo Novelas
+URL: https://jmp2.uk/stvp-ESBC43000013T
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC43000013T_20241106T142336SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
