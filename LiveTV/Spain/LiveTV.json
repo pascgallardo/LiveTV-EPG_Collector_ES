@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28T19:27:42+01:00",
+  "date": "2026-12-29T17:10:13+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -744,15 +744,6 @@
         "url": "https://jmp2.uk/stvp-ESBA330004121"
       },
       {
-        "name": "Space Live",
-        "tvg_id": "ES7000088K",
-        "tvg_name": "Space Live",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000088K_20260901T054146SQUARE.png",
-        "group": "Documentales",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES7000088K"
-      },
-      {
         "name": "Historia y Vida",
         "tvg_id": "ES12000024R",
         "tvg_name": "Historia y Vida",
@@ -760,6 +751,15 @@
         "group": "Documentales",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES12000024R"
+      },
+      {
+        "name": "Ice Pilots",
+        "tvg_id": "ES24000028L",
+        "tvg_name": "Ice Pilots",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES24000028L_20251111T011935SQUARE.png",
+        "group": "Documentales",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES24000028L"
       },
       {
         "name": "Mayday: Catástrofe Aérea",
@@ -787,6 +787,15 @@
         "group": "Documentales",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ESBD1400003QN"
+      },
+      {
+        "name": "Top Gear",
+        "tvg_id": "ES2700002YP",
+        "tvg_name": "Top Gear",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2700002YP_20250805T005824SQUARE.png",
+        "group": "Documentales",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES2700002YP"
       },
       {
         "name": "BBC Historia",
@@ -3129,15 +3138,6 @@
         "url": "https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8"
       },
       {
-        "name": "Top Gear",
-        "tvg_id": "60d356a534f63f000850cdd7",
-        "tvg_name": "Top Gear",
-        "logo": "https://images.pluto.tv/channels/60d356a534f63f000850cdd7/colorLogoPNG_1756396834691.png",
-        "group": "Entretenimiento",
-        "source": "https://m3u.work/YawDD3.m3u",
-        "url": "https://jmp2.uk/plu-60d356a534f63f000850cdd7.m3u8"
-      },
-      {
         "name": "El encantador de perros",
         "tvg_id": "60e45687313c5f0007bc8e94",
         "tvg_name": "El encantador de perros",
@@ -3145,15 +3145,6 @@
         "group": "Entretenimiento",
         "source": "https://m3u.work/YawDD3.m3u",
         "url": "https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8"
-      },
-      {
-        "name": "Ice Pilots",
-        "tvg_id": "61b9edc4a4ca6100070bb407",
-        "tvg_name": "Ice Pilots",
-        "logo": "https://images.pluto.tv/channels/61b9edc4a4ca6100070bb407/colorLogoPNG.png",
-        "group": "Entretenimiento",
-        "source": "https://m3u.work/YawDD3.m3u",
-        "url": "https://jmp2.uk/plu-61b9edc4a4ca6100070bb407.m3u8"
       },
       {
         "name": "Cazasubastas",
@@ -3325,15 +3316,6 @@
         "group": "Entretenimiento",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES4300001K6"
-      },
-      {
-        "name": "Ideas en 5 Minutos",
-        "tvg_id": "ESBC3500002PW",
-        "tvg_name": "Ideas en 5 Minutos",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3500002PW_20241022T051025SQUARE.png",
-        "group": "Entretenimiento",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ESBC3500002PW"
       },
       {
         "name": "Mi Casa",
@@ -3918,15 +3900,6 @@
         "url": "https://jmp2.uk/plu-67164414e40c4a00087f450d.m3u8"
       },
       {
-        "name": "UFC",
-        "tvg_id": "67921b873de7c8cf94233f52",
-        "tvg_name": "UFC",
-        "logo": "https://images.pluto.tv/channels/67921b873de7c8cf94233f52/colorLogoPNG.png",
-        "group": "Deportes",
-        "source": "https://m3u.work/YawDD3.m3u",
-        "url": "https://jmp2.uk/plu-67921b873de7c8cf94233f52.m3u8"
-      },
-      {
         "name": "Pluto TV Snooker 900",
         "tvg_id": "69148c470155f9b136b5d856",
         "tvg_name": "Pluto TV Snooker 900",
@@ -4215,6 +4188,15 @@
         "group": "Cultura",
         "source": "https://m3u.work/YawDD3.m3u",
         "url": "https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8"
+      },
+      {
+        "name": "Space Live",
+        "tvg_id": "69b3db5d61e8e298254c7108",
+        "tvg_name": "Space Live",
+        "logo": "https://images.pluto.tv/channels/69b3db5d61e8e298254c7108/colorLogoPNG_1775061733929.png",
+        "group": "Cultura",
+        "source": "https://m3u.work/YawDD3.m3u",
+        "url": "https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8"
       },
       {
         "name": "Cenando con Pablo",
@@ -5596,6 +5578,15 @@
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e192cd91d13cb4c8cbb6b/?X-Plex-Token=qqMYV41uEvVo_9usvL2W"
       },
       {
+        "name": "Ideas En 5 Minutos",
+        "tvg_id": "643054b1fc3be59477853717-64a355697d24564fba37bab8",
+        "tvg_name": "Ideas En 5 Minutos",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/dfe80db0-76d2-4437-bae4-470236b57cfb/1500x1000_dark_-_Irina_Larionova.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-64a355697d24564fba37bab8/?X-Plex-Token=qqMYV41uEvVo_9usvL2W"
+      },
+      {
         "name": "INTER 24/7",
         "tvg_id": "643054b1fc3be59477853717-69011e71d320237a5a2d9f63",
         "tvg_name": "INTER 24/7",
@@ -6541,6 +6532,15 @@
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-685f25c1a7111a932d28f1ac/?X-Plex-Token=qqMYV41uEvVo_9usvL2W"
       },
       {
+        "name": "Todo Novelas",
+        "tvg_id": "643054b1fc3be59477853717-6490e59918a55242eea95995",
+        "tvg_name": "Todo Novelas",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/0e0759ed-8180-46e7-8fe9-cbc7fa4afbf3/TODO_NOVELAS_-_Logo_1500x1000.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6490e59918a55242eea95995/?X-Plex-Token=qqMYV41uEvVo_9usvL2W"
+      },
+      {
         "name": "Toon Goggles",
         "tvg_id": "643054b1fc3be59477853717-5eea605574085f0040ddc794",
         "tvg_name": "Toon Goggles",
@@ -6631,6 +6631,15 @@
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68b74a235dc5413c905efd62/?X-Plex-Token=qqMYV41uEvVo_9usvL2W"
       },
       {
+        "name": "UFC",
+        "tvg_id": "643054b1fc3be59477853717-66ccac69fdf9cd3a568ef135",
+        "tvg_name": "UFC",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/c2e95493-6f98-4a65-be46-d17200ea068a/UFC_logo_WHT_1500x1000.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66ccac69fdf9cd3a568ef135/?X-Plex-Token=qqMYV41uEvVo_9usvL2W"
+      },
+      {
         "name": "Unbeaten",
         "tvg_id": "643054b1fc3be59477853717-67f45ef989089d917e1b1634",
         "tvg_name": "Unbeaten",
@@ -6647,6 +6656,15 @@
         "group": "Spain",
         "source": "https://m3u.work/hJiHE3ad.m3u",
         "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-60df3e18541143002f3b8607/?X-Plex-Token=qqMYV41uEvVo_9usvL2W"
+      },
+      {
+        "name": "Viajes & Sabores",
+        "tvg_id": "643054b1fc3be59477853717-68251044ae4546e02a6ba4f7",
+        "tvg_name": "Viajes & Sabores",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/03e84b82-8da3-432d-9dfe-fb32927f106e/Logo_Viajes_Sabores_1500x1000_DarkBackground_-_Belen_Bruno.png",
+        "group": "Spain",
+        "source": "https://m3u.work/hJiHE3ad.m3u",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68251044ae4546e02a6ba4f7/?X-Plex-Token=qqMYV41uEvVo_9usvL2W"
       },
       {
         "name": "VR+",
@@ -7197,15 +7215,6 @@
         "url": "https://jmp2.uk/stvp-ESBC27000040I"
       },
       {
-        "name": "Viajes & Sabores",
-        "tvg_id": "ES300033TI",
-        "tvg_name": "Viajes & Sabores",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300033TI_20250805T005128SQUARE.png",
-        "group": "Viajes y Cocina",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES300033TI"
-      },
-      {
         "name": "BBC Food",
         "tvg_id": "ES1800003JN",
         "tvg_name": "BBC Food",
@@ -7352,15 +7361,6 @@
         "group": "Telenovela",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES2900003S3"
-      },
-      {
-        "name": "Todo Novelas",
-        "tvg_id": "ESBC43000013T",
-        "tvg_name": "Todo Novelas",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC43000013T_20241106T142336SQUARE.png",
-        "group": "Telenovela",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ESBC43000013T"
       }
     ],
     "Música & ambiente": [

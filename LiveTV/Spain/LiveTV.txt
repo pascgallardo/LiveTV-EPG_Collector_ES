@@ -554,18 +554,18 @@ URL: https://jmp2.uk/stvp-ESBA330004121
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA330004121_20241022T051202SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Space Live
-TvgID: ES7000088K
-TvgName: Space Live
-URL: https://jmp2.uk/stvp-ES7000088K
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000088K_20260901T054146SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: Historia y Vida
 TvgID: ES12000024R
 TvgName: Historia y Vida
 URL: https://jmp2.uk/stvp-ES12000024R
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES12000024R_20261026T043153SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: Ice Pilots
+TvgID: ES24000028L
+TvgName: Ice Pilots
+URL: https://jmp2.uk/stvp-ES24000028L
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES24000028L_20251111T011935SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: Mayday: Catástrofe Aérea
@@ -587,6 +587,13 @@ TvgID: ESBD1400003QN
 TvgName: Royalworld - Nobleza y Dinastias
 URL: https://jmp2.uk/stvp-ESBD1400003QN
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD1400003QN_20260210T035856SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: Top Gear
+TvgID: ES2700002YP
+TvgName: Top Gear
+URL: https://jmp2.uk/stvp-ES2700002YP
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2700002YP_20250805T005824SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: BBC Historia
@@ -2318,25 +2325,11 @@ URL: https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
 Logo: https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
-Name: Top Gear
-TvgID: 60d356a534f63f000850cdd7
-TvgName: Top Gear
-URL: https://jmp2.uk/plu-60d356a534f63f000850cdd7.m3u8
-Logo: https://images.pluto.tv/channels/60d356a534f63f000850cdd7/colorLogoPNG_1756396834691.png
-Source: https://m3u.work/YawDD3.m3u
---------------------------------------------------
 Name: El encantador de perros
 TvgID: 60e45687313c5f0007bc8e94
 TvgName: El encantador de perros
 URL: https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
 Logo: https://images.pluto.tv/channels/60e45687313c5f0007bc8e94/colorLogoPNG.png
-Source: https://m3u.work/YawDD3.m3u
---------------------------------------------------
-Name: Ice Pilots
-TvgID: 61b9edc4a4ca6100070bb407
-TvgName: Ice Pilots
-URL: https://jmp2.uk/plu-61b9edc4a4ca6100070bb407.m3u8
-Logo: https://images.pluto.tv/channels/61b9edc4a4ca6100070bb407/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Cazasubastas
@@ -2470,13 +2463,6 @@ TvgID: ES4300001K6
 TvgName: Chicas Guapas TV
 URL: https://jmp2.uk/stvp-ES4300001K6
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4300001K6_20251125T101421SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Ideas en 5 Minutos
-TvgID: ESBC3500002PW
-TvgName: Ideas en 5 Minutos
-URL: https://jmp2.uk/stvp-ESBC3500002PW
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3500002PW_20241022T051025SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: Mi Casa
@@ -2933,13 +2919,6 @@ URL: https://jmp2.uk/plu-67164414e40c4a00087f450d.m3u8
 Logo: https://images.pluto.tv/channels/67164414e40c4a00087f450d/colorLogoPNG_1732095042151.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
-Name: UFC
-TvgID: 67921b873de7c8cf94233f52
-TvgName: UFC
-URL: https://jmp2.uk/plu-67921b873de7c8cf94233f52.m3u8
-Logo: https://images.pluto.tv/channels/67921b873de7c8cf94233f52/colorLogoPNG.png
-Source: https://m3u.work/YawDD3.m3u
---------------------------------------------------
 Name: Pluto TV Snooker 900
 TvgID: 69148c470155f9b136b5d856
 TvgName: Pluto TV Snooker 900
@@ -3164,6 +3143,13 @@ TvgID: 61cd7b49543066000713b620
 TvgName: Pluto TV Historia
 URL: https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
 Logo: https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: Space Live
+TvgID: 69b3db5d61e8e298254c7108
+TvgName: Space Live
+URL: https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8
+Logo: https://images.pluto.tv/channels/69b3db5d61e8e298254c7108/colorLogoPNG_1775061733929.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Cenando con Pablo
@@ -4243,6 +4229,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e192
 Logo: https://provider-static.plex.tv/epg/cms/production/cd6eed5a-9ec7-469b-90cd-378bc8e95f3f/pilotos_del_artico_logo_WHT.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: Ideas En 5 Minutos
+TvgID: 643054b1fc3be59477853717-64a355697d24564fba37bab8
+TvgName: Ideas En 5 Minutos
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-64a355697d24564fba37bab8/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/dfe80db0-76d2-4437-bae4-470236b57cfb/1500x1000_dark_-_Irina_Larionova.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: INTER 24/7
 TvgID: 643054b1fc3be59477853717-69011e71d320237a5a2d9f63
 TvgName: INTER 24/7
@@ -4978,6 +4971,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-685f25c
 Logo: https://provider-static.plex.tv/epg/cms/production/c999a045-74ef-4a8d-991f-26b2867d00ef/TodoDrama_WHITERDX.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: Todo Novelas
+TvgID: 643054b1fc3be59477853717-6490e59918a55242eea95995
+TvgName: Todo Novelas
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6490e59918a55242eea95995/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/0e0759ed-8180-46e7-8fe9-cbc7fa4afbf3/TODO_NOVELAS_-_Logo_1500x1000.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Toon Goggles
 TvgID: 643054b1fc3be59477853717-5eea605574085f0040ddc794
 TvgName: Toon Goggles
@@ -5048,6 +5048,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68b74a2
 Logo: https://provider-static.plex.tv/epg/cms/production/1fbf682f-90ba-4318-a649-12c7f89cdc48/LOGO_PLEX_VOYAGE_1500X1000_WHITE.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: UFC
+TvgID: 643054b1fc3be59477853717-66ccac69fdf9cd3a568ef135
+TvgName: UFC
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66ccac69fdf9cd3a568ef135/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/c2e95493-6f98-4a65-be46-d17200ea068a/UFC_logo_WHT_1500x1000.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Unbeaten
 TvgID: 643054b1fc3be59477853717-67f45ef989089d917e1b1634
 TvgName: Unbeaten
@@ -5060,6 +5067,13 @@ TvgID: 643054b1fc3be59477853717-60df3e18541143002f3b8607
 TvgName: USA TODAY
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-60df3e18541143002f3b8607/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
 Logo: https://provider-static.plex.tv/epg/cms/production/ae42c76a-809f-465b-aed8-cfdc8e33a04b/usatoday_logo_light.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Viajes & Sabores
+TvgID: 643054b1fc3be59477853717-68251044ae4546e02a6ba4f7
+TvgName: Viajes & Sabores
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68251044ae4546e02a6ba4f7/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/03e84b82-8da3-432d-9dfe-fb32927f106e/Logo_Viajes_Sabores_1500x1000_DarkBackground_-_Belen_Bruno.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: VR+
@@ -5490,13 +5504,6 @@ URL: https://jmp2.uk/stvp-ESBC27000040I
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC27000040I_20260818T051644SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Viajes & Sabores
-TvgID: ES300033TI
-TvgName: Viajes & Sabores
-URL: https://jmp2.uk/stvp-ES300033TI
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300033TI_20250805T005128SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: BBC Food
 TvgID: ES1800003JN
 TvgName: BBC Food
@@ -5611,13 +5618,6 @@ TvgID: ES2900003S3
 TvgName: Piel Salvaje
 URL: https://jmp2.uk/stvp-ES2900003S3
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2900003S3_20251111T011943SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Todo Novelas
-TvgID: ESBC43000013T
-TvgName: Todo Novelas
-URL: https://jmp2.uk/stvp-ESBC43000013T
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC43000013T_20241106T142336SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
