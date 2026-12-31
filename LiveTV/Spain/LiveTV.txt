@@ -323,6 +323,13 @@ URL: https://live.s2l.workers.dev/hls/flooxer
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/canal_flooxer_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
+Name: José Mota (RTVE)
+TvgID: RTVE_PopUp4.TV
+TvgName: José Mota (RTVE)
+URL: https://rtvelivestream.rtve.es/eventual/gofast/playm4_main.m3u8
+Logo: https://graph.facebook.com/rtveplay/picture?width=200&height=200
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
 
 Group: Informativos
 Name: 24h
@@ -519,25 +526,11 @@ URL: https://jmp2.uk/stvp-ES3200001F1
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3200001F1_20260804T051214SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Love the Planet
-TvgID: ESBC4700002TD
-TvgName: Love the Planet
-URL: https://jmp2.uk/stvp-ESBC4700002TD
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4700002TD_20250722T005644SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: Planeta Salvaje
 TvgID: ES1600003FF
 TvgName: Planeta Salvaje
 URL: https://jmp2.uk/stvp-ES1600003FF
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600003FF_20260421T125606SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: NatureTime
-TvgID: ESBA22000102A
-TvgName: NatureTime
-URL: https://jmp2.uk/stvp-ESBA22000102A
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA22000102A_20241022T050748SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: WaterBear
@@ -547,53 +540,11 @@ URL: https://jmp2.uk/stvp-ESBC170000388
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC170000388_20241022T051159SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: WildEarth
-TvgID: ESBA330004121
-TvgName: WildEarth
-URL: https://jmp2.uk/stvp-ESBA330004121
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA330004121_20241022T051202SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Historia y Vida
-TvgID: ES12000024R
-TvgName: Historia y Vida
-URL: https://jmp2.uk/stvp-ES12000024R
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES12000024R_20261026T043153SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Ice Pilots
-TvgID: ES24000028L
-TvgName: Ice Pilots
-URL: https://jmp2.uk/stvp-ES24000028L
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES24000028L_20251111T011935SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Mayday: Catástrofe Aérea
-TvgID: ES2800002MM
-TvgName: Mayday: Catástrofe Aérea
-URL: https://jmp2.uk/stvp-ES2800002MM
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800002MM_20251013T053451SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: CURIOSITY Now
-TvgID: ES1400002CJ
-TvgName: CURIOSITY Now
-URL: https://jmp2.uk/stvp-ES1400002CJ
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1400002CJ_20250527T014616SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Royalworld - Nobleza y Dinastias
-TvgID: ESBD1400003QN
-TvgName: Royalworld - Nobleza y Dinastias
-URL: https://jmp2.uk/stvp-ESBD1400003QN
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD1400003QN_20260210T035856SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Top Gear
-TvgID: ES2700002YP
-TvgName: Top Gear
-URL: https://jmp2.uk/stvp-ES2700002YP
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2700002YP_20250805T005824SQUARE.png
+Name: Space Live
+TvgID: ES7000088K
+TvgName: Space Live
+URL: https://jmp2.uk/stvp-ES7000088K
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000088K_20260901T054146SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: BBC Historia
@@ -931,8 +882,8 @@ Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 
 Group: Radio_Internacional
-Name: Radio Exterior
-TvgName: Radio Exterior
+Name: Radio Exterior RNE
+TvgName: Radio Exterior RNE
 URL: https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main.m3u8
 Logo: https://graph.facebook.com/RadioExterior/picture?width=200&height=200
 Source: https://m3u.work/OI0Q3l.m3u
@@ -1499,13 +1450,6 @@ URL: https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 Logo: https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
-Name: RTVE Somos Cine
-TvgID: ES33000058B
-TvgName: RTVE Somos Cine
-URL: https://jmp2.uk/stvp-ES33000058B
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000058B_20260915T035838SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: Sony One Hits Acción
 TvgID: ES300006QJ
 TvgName: Sony One Hits Acción
@@ -1548,146 +1492,6 @@ URL: https://jmp2.uk/stvp-ESBC2700003T8
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700003T8_20241022T050457SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Películas Top - Rakuten TV
-TvgID: ES2600013H4
-TvgName: Películas Top - Rakuten TV
-URL: https://jmp2.uk/stvp-ES2600013H4
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600013H4_20241022T050605SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Acción - Rakuten TV
-TvgID: ES2600004BD
-TvgName: Acción - Rakuten TV
-URL: https://jmp2.uk/stvp-ES2600004BD
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600004BD_20260707T050928SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: 100% Navidad - Rakuten TV
-TvgID: ES260001081
-TvgName: 100% Navidad - Rakuten TV
-URL: https://jmp2.uk/stvp-ES260001081
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES260001081_20261102T070254SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Cine Español - Rakuten TV
-TvgID: ES3000008O8
-TvgName: Cine Español - Rakuten TV
-URL: https://jmp2.uk/stvp-ES3000008O8
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000008O8_20241022T050508SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Thrillers - Rakuten TV
-TvgID: ES4100002WB
-TvgName: Thrillers - Rakuten TV
-URL: https://jmp2.uk/stvp-ES4100002WB
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100002WB_20261102T070300SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Sci-Fi - Rakuten TV
-TvgID: ES500004NO
-TvgName: Sci-Fi - Rakuten TV
-URL: https://jmp2.uk/stvp-ES500004NO
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500004NO_20250408T021816SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Comedia - Rakuten TV
-TvgID: ES260000700
-TvgName: Comedia - Rakuten TV
-URL: https://jmp2.uk/stvp-ES260000700
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES260000700_20241022T051222SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Películas de Drama - Rakuten TV
-TvgID: ES2600003UM
-TvgName: Películas de Drama - Rakuten TV
-URL: https://jmp2.uk/stvp-ES2600003UM
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600003UM_20260707T051011SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Películas Románticas - Rakuten TV
-TvgID: ES2600012C9
-TvgName: Películas Románticas - Rakuten TV
-URL: https://jmp2.uk/stvp-ES2600012C9
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600012C9_20241022T050603SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Cine Feel Good – Verdi TV
-TvgID: ESBC2700012RP
-TvgName: Cine Feel Good – Verdi TV
-URL: https://jmp2.uk/stvp-ESBC2700012RP
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700012RP_20241022T050510SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Cines Verdi TV
-TvgID: ESBC2700011AZ
-TvgName: Cines Verdi TV
-URL: https://jmp2.uk/stvp-ESBC2700011AZ
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700011AZ_20241022T050514SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Cine Friki
-TvgID: ESBD800001RJ
-TvgName: Cine Friki
-URL: https://jmp2.uk/stvp-ESBD800001RJ
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800001RJ_20261110T043451SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Cine Western
-TvgID: ES2300005G7
-TvgName: Cine Western
-URL: https://jmp2.uk/stvp-ES2300005G7
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20260127T040149SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Grjngo - Películas Del Oeste
-TvgID: ESBC2700002LO
-TvgName: Grjngo - Películas Del Oeste
-URL: https://jmp2.uk/stvp-ESBC2700002LO
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700002LO_20260310T031628SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: MyTime Movie Network
-TvgID: ESBA2200004G5
-TvgName: MyTime Movie Network
-URL: https://jmp2.uk/stvp-ESBA2200004G5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA2200004G5_20260127T040117SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Runtime Acción
-TvgID: ESBD80000288
-TvgName: Runtime Acción
-URL: https://jmp2.uk/stvp-ESBD80000288
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD80000288_20260915T035850SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Runtime Clásicos
-TvgID: ES2200003DA
-TvgName: Runtime Clásicos
-URL: https://jmp2.uk/stvp-ES2200003DA
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2200003DA_20261110T043528SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Runtime Comedia
-TvgID: ESBD8000033W
-TvgName: Runtime Comedia
-URL: https://jmp2.uk/stvp-ESBD8000033W
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD8000033W_20250722T005652SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Runtime Romance
-TvgID: ESBD800004KU
-TvgName: Runtime Romance
-URL: https://jmp2.uk/stvp-ESBD800004KU
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800004KU_20260804T051244SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Runtime Christmas
-TvgID: ES700004C8
-TvgName: Runtime Christmas
-URL: https://jmp2.uk/stvp-ES700004C8
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700004C8_20261208T061026SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: Acción+
 TvgID: ES1300002TA
 TvgName: Acción+
@@ -1714,34 +1518,6 @@ TvgID: ES1300006Z3
 TvgName: Epic
 URL: https://jmp2.uk/stvp-ES1300006Z3
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300006Z3_20261117T041740SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Todo Pasión
-TvgID: ES900002ZD
-TvgName: Todo Pasión
-URL: https://jmp2.uk/stvp-ES900002ZD
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES900002ZD_20250422T103210SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Trailers
-TvgID: ESBC1700004PX
-TvgName: Trailers
-URL: https://jmp2.uk/stvp-ESBC1700004PX
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC1700004PX_20250715T004332SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: NEW K-MOVIES
-TvgID: ES170000433
-TvgName: NEW K-MOVIES
-URL: https://jmp2.uk/stvp-ES170000433
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES170000433_20251013T053454SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: FreeTV Clásico
-TvgID: ES500008IU
-TvgName: FreeTV Clásico
-URL: https://jmp2.uk/stvp-ES500008IU
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500008IU_20260901T054052SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
@@ -2142,34 +1918,6 @@ URL: https://jmp2.uk/plu-5f9853138d19af0007104a8d.m3u8
 Logo: https://images.pluto.tv/channels/5f9853138d19af0007104a8d/colorLogoPNG_1797429415738.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
-Name: Comedia Made in Spain
-TvgID: ESAJ3800005C5
-TvgName: Comedia Made in Spain
-URL: https://jmp2.uk/stvp-ESAJ3800005C5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ3800005C5_20241022T050710SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: LOL España
-TvgID: ES1600006S8
-TvgName: LOL España
-URL: https://jmp2.uk/stvp-ES1600006S8
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600006S8_20260721T035558SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Just For Laughs
-TvgID: ESBC2700008SK
-TvgName: Just For Laughs
-URL: https://jmp2.uk/stvp-ESBC2700008SK
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700008SK_20241022T051028SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: MTV Catfish
-TvgID: ESAJ3800003LX
-TvgName: MTV Catfish
-URL: https://jmp2.uk/stvp-ESAJ3800003LX
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ3800003LX_20241022T050742SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 
 Group: Crimen y Misterio
 Name: Los nuevos detectives
@@ -2325,6 +2073,13 @@ URL: https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
 Logo: https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
+Name: Top Gear
+TvgID: 60d356a534f63f000850cdd7
+TvgName: Top Gear
+URL: https://jmp2.uk/plu-60d356a534f63f000850cdd7.m3u8
+Logo: https://images.pluto.tv/channels/60d356a534f63f000850cdd7/colorLogoPNG_1756396834691.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
 Name: El encantador de perros
 TvgID: 60e45687313c5f0007bc8e94
 TvgName: El encantador de perros
@@ -2332,11 +2087,25 @@ URL: https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
 Logo: https://images.pluto.tv/channels/60e45687313c5f0007bc8e94/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
+Name: Ice Pilots
+TvgID: 61b9edc4a4ca6100070bb407
+TvgName: Ice Pilots
+URL: https://jmp2.uk/plu-61b9edc4a4ca6100070bb407.m3u8
+Logo: https://images.pluto.tv/channels/61b9edc4a4ca6100070bb407/colorLogoPNG.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
 Name: Cazasubastas
 TvgID: 6335a6b6e6f7a600076e589e
 TvgName: Cazasubastas
 URL: https://jmp2.uk/plu-6335a6b6e6f7a600076e589e.m3u8
 Logo: https://images.pluto.tv/channels/6335a6b6e6f7a600076e589e/colorLogoPNG.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: La fiebre del Jade
+TvgID: 65254e8d81f9420008342cee
+TvgName: La fiebre del Jade
+URL: https://jmp2.uk/plu-65254e8d81f9420008342cee.m3u8
+Logo: https://images.pluto.tv/channels/65254e8d81f9420008342cee/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: COPS
@@ -2395,13 +2164,6 @@ URL: https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U
 Logo: https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/e481c9fa-07c8-4345-8638-47527a0b807b.jpeg
 Source: https://m3u.work/ICEQGPH.m3u
 --------------------------------------------------
-Name: RTVE Saber y Ganar
-TvgID: ES3300004P0
-TvgName: RTVE Saber y Ganar
-URL: https://jmp2.uk/stvp-ES3300004P0
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: Anime Visión
 TvgID: ES300029LP
 TvgName: Anime Visión
@@ -2416,144 +2178,11 @@ URL: https://jmp2.uk/stvp-ES3000288I
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000288I_20250326T013528SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Beyblade
-TvgID: ES1400001T8
-TvgName: Beyblade
-URL: https://jmp2.uk/stvp-ES1400001T8
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1400001T8_20241106T142204SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Inazuma Eleven
-TvgID: ES2100003VE
-TvgName: Inazuma Eleven
-URL: https://jmp2.uk/stvp-ES2100003VE
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2100003VE_20260818T050632SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Yu-Gi-Oh!
-TvgID: ES7000056Z
-TvgName: Yu-Gi-Oh!
-URL: https://jmp2.uk/stvp-ES7000056Z
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000056Z_20250408T021823SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Dhar Mann TV
-TvgID: ES3800002V5
-TvgName: Dhar Mann TV
-URL: https://jmp2.uk/stvp-ES3800002V5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3800002V5_20251111T011933SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Mark Rober TV
-TvgID: ES4100001XD
-TvgName: Mark Rober TV
-URL: https://jmp2.uk/stvp-ES4100001XD
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100001XD_20251111T011941SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: BBC Lifestyle
-TvgID: ES18000040D
-TvgName: BBC Lifestyle
-URL: https://jmp2.uk/stvp-ES18000040D
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES18000040D_20260929T040939SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Chicas Guapas TV
-TvgID: ES4300001K6
-TvgName: Chicas Guapas TV
-URL: https://jmp2.uk/stvp-ES4300001K6
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4300001K6_20251125T101421SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Mi Casa
-TvgID: ES4400002LI
-TvgName: Mi Casa
-URL: https://jmp2.uk/stvp-ES4400002LI
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400002LI_20260707T050954SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: MTV Cribs
-TvgID: ESAJ3800006TT
-TvgName: MTV Cribs
-URL: https://jmp2.uk/stvp-ESAJ3800006TT
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ3800006TT_20241106T142236SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: MTV Originals
-TvgID: ESAJ380000226
-TvgName: MTV Originals
-URL: https://jmp2.uk/stvp-ESAJ380000226
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ380000226_20241022T050331SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Sony One Shark Tank
-TvgID: ES300004C9
-TvgName: Sony One Shark Tank
-URL: https://jmp2.uk/stvp-ES300004C9
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300004C9_20260528T055651SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Teen Vee
-TvgID: ESBC4700003RJ
-TvgName: Teen Vee
-URL: https://jmp2.uk/stvp-ESBC4700003RJ
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4700003RJ_20241106T142207SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: H2O & Friends
-TvgID: ES1200005Z1
-TvgName: H2O & Friends
-URL: https://jmp2.uk/stvp-ES1200005Z1
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1200005Z1_20260505T085421SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Xataka
-TvgID: ES42000022E
-TvgName: Xataka
-URL: https://jmp2.uk/stvp-ES42000022E
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES42000022E_20251202T002550SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: ¡Hola! Play
-TvgID: ES26000025M
-TvgName: ¡Hola! Play
-URL: https://jmp2.uk/stvp-ES26000025M
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES26000025M_20241210T052650SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: 2M
-TvgID: ES4700001VS
-TvgName: 2M
-URL: https://jmp2.uk/stvp-ES4700001VS
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4700001VS_20260224T030748SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Encantador de Perros
-TvgID: ESBA3300033PL
-TvgName: Encantador de Perros
-URL: https://jmp2.uk/stvp-ESBA3300033PL
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300033PL_20241022T050532SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Estilo y Vida – Rakuten TV
-TvgID: ES26000068D
-TvgName: Estilo y Vida – Rakuten TV
-URL: https://jmp2.uk/stvp-ES26000068D
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES26000068D_20260707T050942SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Quantum Makers
-TvgID: ES120000498
-TvgName: Quantum Makers
-URL: https://jmp2.uk/stvp-ES120000498
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES120000498_20261124T072706SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: CJ ENM K-Novelas en Español
-TvgID: ES1700003C6
-TvgName: CJ ENM K-Novelas en Español
-URL: https://jmp2.uk/stvp-ES1700003C6
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png
+Name: Ideas en 5 Minutos
+TvgID: ESBC3500002PW
+TvgName: Ideas en 5 Minutos
+URL: https://jmp2.uk/stvp-ESBC3500002PW
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3500002PW_20241022T051025SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
@@ -2570,6 +2199,13 @@ TvgID: 629a066860ef810008267b70
 TvgName: Detective Conan
 URL: https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
 Logo: https://images.pluto.tv/channels/629a066860ef810008267b70/colorLogoPNG_1780997960365.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: Inazuma Eleven
+TvgID: 632c6df43d2bc5000751f621
+TvgName: Inazuma Eleven
+URL: https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8
+Logo: https://images.pluto.tv/channels/632c6df43d2bc5000751f621/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Lupin
@@ -2605,6 +2241,13 @@ TvgID: 680ba8992472a7200a183eb5
 TvgName: One Piece
 URL: https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8
 Logo: https://images.pluto.tv/channels/680ba8992472a7200a183eb5/colorLogoPNG_1748955630923.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: Yu-Gi-Oh!
+TvgID: 63eb96754e83e70008ab8941
+TvgName: Yu-Gi-Oh!
+URL: https://jmp2.uk/plu-63eb96754e83e70008ab8941.m3u8
+Logo: https://images.pluto.tv/channels/63eb96754e83e70008ab8941/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Pluto TV Junior
@@ -2724,6 +2367,13 @@ TvgID: 6a0c25fe09705ebdf7e4599a
 TvgName: Pippi Calzaslargas
 URL: https://jmp2.uk/plu-6a0c25fe09705ebdf7e4599a.m3u8
 Logo: https://images.pluto.tv/channels/6a0c25fe09705ebdf7e4599a/colorLogoPNG_1780925919473.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: H2O & Friends
+TvgID: 69fc906b90dc413f536059a1
+TvgName: H2O & Friends
+URL: https://jmp2.uk/plu-69fc906b90dc413f536059a1.m3u8
+Logo: https://images.pluto.tv/channels/69fc906b90dc413f536059a1/colorLogoPNG_1780583615660.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Mr. Bean
@@ -2867,41 +2517,6 @@ TvgName: el-pais
 URL: https://daiconnect.com/live/hls/tvup/rk-elpais/.m3u8?ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_channelstore_channel_id=926&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_did&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_market=es&ads_network_name=RakutenTV&ads_opt_out_flag=1&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=el-pais_es&ads_rtv_content_id=5598&ads_rtv_content_language=es&ads_streaming_id=71e03dc1-ee09-489a-a8b0-1bda7dab066b&ads_tcs_channel_id=926&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 Logo: https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/2ed79327-afc6-47cb-9e5a-5b8c67aa60ff.jpeg
 Source: https://m3u.work/ICEQGPH.m3u
---------------------------------------------------
-Name: Actualidad 360
-TvgID: ES300034BT
-TvgName: Actualidad 360
-URL: https://jmp2.uk/stvp-ES300034BT
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300034BT_20260818T050609SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: CNN en Español
-TvgID: ES34000039I
-TvgName: CNN en Español
-URL: https://jmp2.uk/stvp-ES34000039I
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES34000039I_20260622T063630SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: El Confidencial
-TvgID: ESBC1400001L8
-TvgName: El Confidencial
-URL: https://jmp2.uk/stvp-ESBC1400001L8
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC1400001L8_20241022T050529SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: El País
-TvgID: ESBC39000033J
-TvgName: El País
-URL: https://jmp2.uk/stvp-ESBC39000033J
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC39000033J_20241106T142306SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Euronews EN DIRECTO
-TvgID: ES260000968
-TvgName: Euronews EN DIRECTO
-URL: https://jmp2.uk/stvp-ES260000968
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES260000968_20260707T050947SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
 Group: Deportes
@@ -3110,6 +2725,13 @@ URL: https://jmp2.uk/plu-61922be835f3910007fc58f6.m3u8
 Logo: https://images.pluto.tv/channels/61922be835f3910007fc58f6/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
+Name: Historia y Vida
+TvgID: 67517f923a61d40008c451f0
+TvgName: Historia y Vida
+URL: https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
+Logo: https://images.pluto.tv/channels/67517f923a61d40008c451f0/colorLogoPNG.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
 Name: Nature Time
 TvgID: 60dd6b1da79e4d0007309455
 TvgName: Nature Time
@@ -3143,13 +2765,6 @@ TvgID: 61cd7b49543066000713b620
 TvgName: Pluto TV Historia
 URL: https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
 Logo: https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png
-Source: https://m3u.work/YawDD3.m3u
---------------------------------------------------
-Name: Space Live
-TvgID: 69b3db5d61e8e298254c7108
-TvgName: Space Live
-URL: https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8
-Logo: https://images.pluto.tv/channels/69b3db5d61e8e298254c7108/colorLogoPNG_1775061733929.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Cenando con Pablo
@@ -3187,6 +2802,13 @@ TvgID: 6a846ccd99e7db5e8a1d9b5f
 TvgName: That's Rock
 URL: https://jmp2.uk/plu-6a846ccd99e7db5e8a1d9b5f.m3u8
 Logo: https://images.pluto.tv/channels/6a846ccd99e7db5e8a1d9b5f/colorLogoPNG_1790781023873.png
+Source: https://m3u.work/YawDD3.m3u
+--------------------------------------------------
+Name: MTV Originals
+TvgID: 5f1aadf373bed3000794d1d7
+TvgName: MTV Originals
+URL: https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
+Logo: https://images.pluto.tv/channels/5f1aadf373bed3000794d1d7/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
 Name: Metal.Rocks
@@ -3725,6 +3347,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66be944
 Logo: https://provider-static.plex.tv/epg/cms/production/c94e3220-9a45-42e9-8bdb-01fc43e0f27c/white_textAction_Hollywood_Movies_logo_dark_-_Angela_Chan.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: Actualidad 360
+TvgID: 643054b1fc3be59477853717-682510ec0f741b077c360512
+TvgName: Actualidad 360
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-682510ec0f741b077c360512/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/c8f6acf9-137f-4d15-ae6d-5ccca8afdb6f/Logo_Actualidad360_1500x1000_DarkBackground_-_Belen_BrunWHITE_TEXTo.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: AddictaTV
 TvgID: 643054b1fc3be59477853717-69d6d88b1790acff6189dea5
 TvgName: AddictaTV
@@ -3786,6 +3415,13 @@ TvgID: 643054b1fc3be59477853717-68caada21fabab6eb2e99331
 TvgName: Bassmaster
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68caada21fabab6eb2e99331/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
 Logo: https://provider-static.plex.tv/epg/cms/production/f6d14e42-d9be-4f81-893f-cb676d32c473/BassmasterChannel_DarkBackground_-_Will_Flowers.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Beyblade
+TvgID: 643054b1fc3be59477853717-66fd331e216b603e031725f6
+TvgName: Beyblade
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66fd331e216b603e031725f6/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/154865e3-15a5-4f2f-874c-cfd1affee212/Plex_Beyblade_Color_Logo.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: Billiard TV
@@ -3870,6 +3506,20 @@ TvgID: 643054b1fc3be59477853717-65623e0eb7d737841f30a4ff
 TvgName: Cheaters en Español
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-65623e0eb7d737841f30a4ff/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
 Logo: https://provider-static.plex.tv/epg/cms/production/b0328822-b149-4524-ad89-1c87c2543268/FilmRise_CheatersEnEspanol_Logo_ColorRDX.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Cine Friki
+TvgID: 643054b1fc3be59477853717-6490e17c18a55242eea95991
+TvgName: Cine Friki
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6490e17c18a55242eea95991/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/1e8b55ca-ef52-42c6-8390-45b1561f3d15/CINE_FRIKI_-_Logo_blanc_1500x1000_-_JC_DERSOIR.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Cine Western
+TvgID: 643054b1fc3be59477853717-66ea174c9502c5778b828d47
+TvgName: Cine Western
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66ea174c9502c5778b828d47/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/1be934c5-1520-439c-8b0d-52a4f7716311/CinewesternWhite_LogoRDX.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: CINEPRIDE
@@ -4103,6 +3753,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-691d5cb
 Logo: https://provider-static.plex.tv/epg/cms/production/471205b6-08e3-4ee9-8d67-8035fd2aac1c/FreeTV_Banda.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: FreeTV Clásico
+TvgID: 643054b1fc3be59477853717-631bbc79a273cc38add9e5e1
+TvgName: FreeTV Clásico
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-631bbc79a273cc38add9e5e1/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/d7752fdc-4bdf-4671-823c-ab3295cf2ed8/Free-TV_Clasico_1500X1000_dark_and_light.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: FreeTV Hits
 TvgID: 643054b1fc3be59477853717-6018913ea15130002b284191
 TvgName: FreeTV Hits
@@ -4229,13 +3886,6 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e192
 Logo: https://provider-static.plex.tv/epg/cms/production/cd6eed5a-9ec7-469b-90cd-378bc8e95f3f/pilotos_del_artico_logo_WHT.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
-Name: Ideas En 5 Minutos
-TvgID: 643054b1fc3be59477853717-64a355697d24564fba37bab8
-TvgName: Ideas En 5 Minutos
-URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-64a355697d24564fba37bab8/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
-Logo: https://provider-static.plex.tv/epg/cms/production/dfe80db0-76d2-4437-bae4-470236b57cfb/1500x1000_dark_-_Irina_Larionova.png
-Source: https://m3u.work/hJiHE3ad.m3u
---------------------------------------------------
 Name: INTER 24/7
 TvgID: 643054b1fc3be59477853717-69011e71d320237a5a2d9f63
 TvgName: INTER 24/7
@@ -4276,13 +3926,6 @@ TvgID: 643054b1fc3be59477853717-64704954e536e0faaf10be9f
 TvgName: Just For Laughs Gags
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-64704954e536e0faaf10be9f/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
 Logo: https://provider-static.plex.tv/epg/cms/production/a3d02bc9-13e3-4263-aff8-6a8512501b80/1500x1500_Just_for_laughs_CARLOS_PACHECO.png
-Source: https://m3u.work/hJiHE3ad.m3u
---------------------------------------------------
-Name: La Fiebre del Jade
-TvgID: 643054b1fc3be59477853717-666e1af3d91d13cb4c8cbb6d
-TvgName: La Fiebre del Jade
-URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e1af3d91d13cb4c8cbb6d/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
-Logo: https://provider-static.plex.tv/epg/cms/production/fd21a845-1ffb-443d-91de-35d2dc3cb12c/channel_logo_1500x1000_light.png.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: Legacy
@@ -4348,6 +3991,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68e9436
 Logo: https://provider-static.plex.tv/epg/cms/production/4171a6a6-6d73-481a-ad91-15166befee06/Channel_Logo_MetalRocks_Color_-_Ricardo_RivasRDX.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: Mi Casa
+TvgID: 643054b1fc3be59477853717-666e1d14d91d13cb4c8cbb73
+TvgName: Mi Casa
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e1d14d91d13cb4c8cbb73/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/024f4cb9-2765-4ec5-b222-dc3388106f16/channel_logo_1500x1000_light.png.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Milenio Television
 TvgID: 643054b1fc3be59477853717-65b16e7b115f5ad5450cfdac
 TvgName: Milenio Television
@@ -4402,6 +4052,13 @@ TvgID: 643054b1fc3be59477853717-650b5bb3f4b2d9579946a500
 TvgName: Mythical 24/7
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-650b5bb3f4b2d9579946a500/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
 Logo: https://provider-static.plex.tv/epg/cms/production/cbce9562-c7a6-460c-9d07-02ab8724bbc5/Light_Logo__Mythical_24_7_1500x1000.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: MyTime Movie Network
+TvgID: 643054b1fc3be59477853717-64487696af92c31f4a190bc4
+TvgName: MyTime Movie Network
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-64487696af92c31f4a190bc4/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/eb43f8a1-fb9e-4a1b-b0db-0d720db95f66/MT_PLEX_1500x1000_SPAIN_WHITE_-_Sam_Abraham.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: Naturaleza
@@ -4628,11 +4285,32 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6470477
 Logo: https://provider-static.plex.tv/epg/cms/production/518ddf05-c7a3-4c37-aa51-1c0dde8e671b/Logo---white_Ben_Deloughery.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: Runtime Acción
+TvgID: 643054b1fc3be59477853717-668420c2cd6f1d3940941157
+TvgName: Runtime Acción
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-668420c2cd6f1d3940941157/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/39d2ddfb-c83e-4dbd-85dd-748e951f3c1b/Runtime_ES_Accion_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Runtime Ana y los 7
 TvgID: 643054b1fc3be59477853717-66841fb8702b9db9f817725a
 TvgName: Runtime Ana y los 7
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841fb8702b9db9f817725a/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
 Logo: https://provider-static.plex.tv/epg/cms/production/b69028cf-3d86-4e92-a816-e5f4dfff47e7/Runtime_ES_Ana_y_Los_7_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Runtime Clásicos
+TvgID: 643054b1fc3be59477853717-66841b30702b9db9f8177258
+TvgName: Runtime Clásicos
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841b30702b9db9f8177258/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/8019022a-2401-4d51-990c-fdf0f5ac1f54/Runtime_ES_Clasicos_Dark_Mode_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Runtime Comedia
+TvgID: 643054b1fc3be59477853717-66841966702b9db9f8177256
+TvgName: Runtime Comedia
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841966702b9db9f8177256/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/05de98ea-6a31-46f4-9b8e-07c344d66510/Runtime_ES_Comedia_Dark_Mode_Logordx.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: Runtime Crimen
@@ -4647,6 +4325,13 @@ TvgID: 643054b1fc3be59477853717-66840486cd6f1d3940941151
 TvgName: Runtime Familia
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840486cd6f1d3940941151/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
 Logo: https://provider-static.plex.tv/epg/cms/production/c0981fcf-6369-4c85-9a6e-09413be0911d/Runtime_ES_Familia_Attribution_Logordx.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: Runtime Romance
+TvgID: 643054b1fc3be59477853717-668402fa702b9db9f8177254
+TvgName: Runtime Romance
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-668402fa702b9db9f8177254/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/de846d7d-8bcd-4d63-876f-5b15c3368f9a/Runtime_BR_Romance_Dark_Mode_Logordx.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: Runtime Series
@@ -4978,6 +4663,13 @@ URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6490e59
 Logo: https://provider-static.plex.tv/epg/cms/production/0e0759ed-8180-46e7-8fe9-cbc7fa4afbf3/TODO_NOVELAS_-_Logo_1500x1000.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
+Name: Todo Pasión
+TvgID: 643054b1fc3be59477853717-68864d2d062dc5a487f806e0
+TvgName: Todo Pasión
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68864d2d062dc5a487f806e0/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/cms/production/a0a3a170-5591-4904-8191-4766a2b203a6/LOGO_BLANC_-_JC_DERSOIRRDX.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
 Name: Toon Goggles
 TvgID: 643054b1fc3be59477853717-5eea605574085f0040ddc794
 TvgName: Toon Goggles
@@ -5123,6 +4815,13 @@ TvgID: 643054b1fc3be59477853717-6880001d015fe7e375a1a0a8
 TvgName: Wedotv Amor Piel Salvaje
 URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6880001d015fe7e375a1a0a8/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
 Logo: https://provider-static.plex.tv/epg/cms/production/7aa34d17-de26-4b64-b4cc-628d572de91f/PielLight_Logo__1_.png
+Source: https://m3u.work/hJiHE3ad.m3u
+--------------------------------------------------
+Name: WildEarth
+TvgID: 643054b1fc3be59477853717-60d4edddb2fdec002c141135
+TvgName: WildEarth
+URL: https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-60d4edddb2fdec002c141135/?X-Plex-Token=qqMYV41uEvVo_9usvL2W
+Logo: https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png
 Source: https://m3u.work/hJiHE3ad.m3u
 --------------------------------------------------
 Name: Wineman
@@ -5351,152 +5050,8 @@ URL: https://jmp2.uk/stvp-ES300005EL
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300005EL_20261026T043223SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Cuéntame cómo pasó
-TvgID: ES400002P5
-TvgName: Cuéntame cómo pasó
-URL: https://jmp2.uk/stvp-ES400002P5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20261124T072646SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: RTVE La Moderna
-TvgID: ES33000036Q
-TvgName: RTVE La Moderna
-URL: https://jmp2.uk/stvp-ES33000036Q
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: RTVE La Promesa
-TvgID: ES3300006QL
-TvgName: RTVE La Promesa
-URL: https://jmp2.uk/stvp-ES3300006QL
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300006QL_20261026T043207SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Alerta Cobra
-TvgID: ES45000012U
-TvgName: Alerta Cobra
-URL: https://jmp2.uk/stvp-ES45000012U
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES45000012U_20251202T002544SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Series K COMEDIA ROMÁNTICA
-TvgID: ES200041FT
-TvgName: Series K COMEDIA ROMÁNTICA
-URL: https://jmp2.uk/stvp-ES200041FT
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20261201T052759SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Series K DRAMA
-TvgID: ES200040YF
-TvgName: Series K DRAMA
-URL: https://jmp2.uk/stvp-ES200040YF
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: K-Drama+
-TvgID: ESBD4100001DU
-TvgName: K-Drama+
-URL: https://jmp2.uk/stvp-ESBD4100001DU
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD4100001DU_20261208T060944SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Los Gipsy Kings - Rakuten TV
-TvgID: ES2900002JG
-TvgName: Los Gipsy Kings - Rakuten TV
-URL: https://jmp2.uk/stvp-ES2900002JG
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2900002JG_20250923T011554SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-
-Group: Deporte
-Name: DFB Play TV
-TvgID: ES3200003OC
-TvgName: DFB Play TV
-URL: https://jmp2.uk/stvp-ES3200003OC
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3200003OC_20251230T030907SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: MyPadel TV
-TvgID: ES30000091V
-TvgName: MyPadel TV
-URL: https://jmp2.uk/stvp-ES30000091V
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES30000091V_20241022T050555SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Rally.TV FAST+
-TvgID: ES51000017V
-TvgName: Rally.TV FAST+
-URL: https://jmp2.uk/stvp-ES51000017V
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES51000017V_20260120T031334SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Red Bull TV
-TvgID: ES3800001V1
-TvgName: Red Bull TV
-URL: https://jmp2.uk/stvp-ES3800001V1
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3800001V1_20260113T032331SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Rugby Challenge
-TvgID: ES4300004JP
-TvgName: Rugby Challenge
-URL: https://jmp2.uk/stvp-ES4300004JP
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4300004JP_20260120T031337SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Surf Channel
-TvgID: ES3400002PY
-TvgName: Surf Channel
-URL: https://jmp2.uk/stvp-ES3400002PY
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400002PY_20250121T012834SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Real Madrid TV
-TvgID: ES3500003JZ
-TvgName: Real Madrid TV
-URL: https://jmp2.uk/stvp-ES3500003JZ
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3500003JZ_20261124T072712SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Manchester City
-TvgID: ES1700007B1
-TvgName: Manchester City
-URL: https://jmp2.uk/stvp-ES1700007B1
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700007B1_20261208T061004SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-
-Group: Crimen
-Name: Crimen - Rakuten TV
-TvgID: ES2600005G9
-TvgName: Crimen - Rakuten TV
-URL: https://jmp2.uk/stvp-ES2600005G9
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600005G9_20241126T043110SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Crimenes Reales
-TvgID: ES3300001MC
-TvgName: Crimenes Reales
-URL: https://jmp2.uk/stvp-ES3300001MC
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300001MC_20241210T052636SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Forensic Files
-TvgID: ES2600001MC
-TvgName: Forensic Files
-URL: https://jmp2.uk/stvp-ES2600001MC
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600001MC_20250722T005647SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 
 Group: Viajes y Cocina
-Name: RTVE Cocina
-TvgID: ES33000079W
-TvgName: RTVE Cocina
-URL: https://jmp2.uk/stvp-ES33000079W
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000079W_20260721T035618SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: Journy TV
 TvgID: ESBC27000040I
 TvgName: Journy TV
@@ -5513,83 +5068,6 @@ Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
 Group: Niños
-Name: BABY SHARK TV
-TvgID: ES17000065P
-TvgName: BABY SHARK TV
-URL: https://jmp2.uk/stvp-ES17000065P
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES17000065P_20260915T035727SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Caillou
-TvgID: ES4800002OZ
-TvgName: Caillou
-URL: https://jmp2.uk/stvp-ES4800002OZ
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4800002OZ_20261124T074023SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Cry Babies
-TvgID: ES4400005EJ
-TvgName: Cry Babies
-URL: https://jmp2.uk/stvp-ES4400005EJ
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400005EJ_20251209T004308SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: duckTV
-TvgID: ESBC4700001GR
-TvgName: duckTV
-URL: https://jmp2.uk/stvp-ESBC4700001GR
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4700001GR_20241022T050629SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: La Abeja Maya
-TvgID: ESBD3200002V5
-TvgName: La Abeja Maya
-URL: https://jmp2.uk/stvp-ESBD3200002V5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200002V5_20250307T152147SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Las 3 Mellizas
-TvgID: ES4400001N3
-TvgName: Las 3 Mellizas
-URL: https://jmp2.uk/stvp-ES4400001N3
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400001N3_20260421T125609SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: LooLoo Kids
-TvgID: ES5000001CS
-TvgName: LooLoo Kids
-URL: https://jmp2.uk/stvp-ES5000001CS
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES5000001CS_20250218T035957SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Pocoyó
-TvgID: ESBC3900004ED
-TvgName: Pocoyó
-URL: https://jmp2.uk/stvp-ESBC3900004ED
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20261208T061019SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Mr Bean Animated
-TvgID: ES900001SH
-TvgName: Mr Bean Animated
-URL: https://jmp2.uk/stvp-ES900001SH
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES900001SH_20250923T011557SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Rabbids : La invasion
-TvgID: ESBD2300003S5
-TvgName: Rabbids : La invasion
-URL: https://jmp2.uk/stvp-ESBD2300003S5
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2300003S5_20251013T053506SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: SuperToons TV
-TvgID: ESBD5100001G0
-TvgName: SuperToons TV
-URL: https://jmp2.uk/stvp-ESBD5100001G0
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD5100001G0_20250729T045047SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: Video Game Heroes
 TvgID: ES340000152
 TvgName: Video Game Heroes
@@ -5602,22 +5080,6 @@ TvgID: ES1600007AI
 TvgName: Teletubbies
 URL: https://jmp2.uk/stvp-ES1600007AI
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600007AI_20261124T074018SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Pingu
-TvgID: ES2100002BU
-TvgName: Pingu
-URL: https://jmp2.uk/stvp-ES2100002BU
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2100002BU_20260901T054127SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-
-Group: Telenovela
-Name: Piel Salvaje
-TvgID: ES2900003S3
-TvgName: Piel Salvaje
-URL: https://jmp2.uk/stvp-ES2900003S3
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2900003S3_20251111T011943SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
