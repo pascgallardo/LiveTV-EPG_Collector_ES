@@ -9,10 +9,14 @@ https://live.s2l.workers.dev/hls/antena3
 https://live.s2l.workers.dev/hls/cuatro
 #EXTINF:-1 tvg-id="Telecinco HD" tvg-name="Telecinco" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/telecinco_cuadrado.jpg" group-title="Generalistas",Telecinco
 https://live.s2l.workers.dev/hls/telecinco
+#EXTINF:-1 tvg-id="La Sexta HD" tvg-name="La Sexta" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/lasexta_cuadrado.jpg" group-title="Generalistas",La Sexta
+https://live.s2l.workers.dev/hls/lasexta
 #EXTINF:-1 tvg-id="La Séptima" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/laseptima_cuadrado.png" group-title="Generalistas",La Septima
 https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 #EXTINF:-1 tvg-id="Canal Sur Andalucía" tvg-name="Canal Sur Andalucía" tvg-logo="https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/canalsurandalucia_verde_cuadrado.jpg" group-title="Generalistas",Canal Sur Andalucía
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+#EXTINF:-1 tvg-id="Neox" tvg-name="Neox" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/neox_amarillo_cuadrado.jpg" group-title="Generalistas",Neox
+https://live.s2l.workers.dev/hls/neox
 #EXTINF:-1 tvg-id="Nova" tvg-name="Nova" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/nova_cuadrado.jpg" group-title="Generalistas",Nova
 https://live.s2l.workers.dev/hls/nova
 #EXTINF:-1 tvg-id="Atreseries" tvg-name="Atreseries" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/atreseries_cuadrado.jpg" group-title="Generalistas",Atreseries

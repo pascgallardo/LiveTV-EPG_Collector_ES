@@ -40,6 +40,14 @@
     "img": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/telecinco_cuadrado.jpg"
   },
   {
+    "name": "La Sexta",
+    "tvg_id": "La Sexta HD",
+    "tvg_name": "La Sexta",
+    "type": "Generalistas",
+    "url": "https://live.s2l.workers.dev/hls/lasexta",
+    "img": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/lasexta_cuadrado.jpg"
+  },
+  {
     "name": "La Septima",
     "tvg_id": "La Séptima",
     "tvg_name": "",
@@ -54,6 +62,14 @@
     "type": "Generalistas",
     "url": "https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8",
     "img": "https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/canalsurandalucia_verde_cuadrado.jpg"
+  },
+  {
+    "name": "Neox",
+    "tvg_id": "Neox",
+    "tvg_name": "Neox",
+    "type": "Generalistas",
+    "url": "https://live.s2l.workers.dev/hls/neox",
+    "img": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/neox_amarillo_cuadrado.jpg"
   },
   {
     "name": "Nova",

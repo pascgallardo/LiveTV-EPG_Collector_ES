@@ -34,6 +34,13 @@ URL: https://live.s2l.workers.dev/hls/telecinco
 Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/telecinco_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
+Name: La Sexta
+TvgID: La Sexta HD
+TvgName: La Sexta
+URL: https://live.s2l.workers.dev/hls/lasexta
+Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/lasexta_cuadrado.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
 Name: La Septima
 TvgID: La Séptima
 URL: https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
@@ -45,6 +52,13 @@ TvgID: Canal Sur Andalucía
 TvgName: Canal Sur Andalucía
 URL: https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/canalsurandalucia_verde_cuadrado.jpg
+Source: https://m3u.work/OI0Q3l.m3u
+--------------------------------------------------
+Name: Neox
+TvgID: Neox
+TvgName: Neox
+URL: https://live.s2l.workers.dev/hls/neox
+Logo: https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/neox_amarillo_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
 Name: Nova

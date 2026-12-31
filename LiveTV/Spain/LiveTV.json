@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31T16:56:14+01:00",
+  "date": "2026-12-31T17:53:08+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -48,6 +48,15 @@
         "url": "https://live.s2l.workers.dev/hls/telecinco"
       },
       {
+        "name": "La Sexta",
+        "tvg_id": "La Sexta HD",
+        "tvg_name": "La Sexta",
+        "logo": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/lasexta_cuadrado.jpg",
+        "group": "Generalistas",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://live.s2l.workers.dev/hls/lasexta"
+      },
+      {
         "name": "La Septima",
         "tvg_id": "La Séptima",
         "tvg_name": "",
@@ -64,6 +73,15 @@
         "group": "Generalistas",
         "source": "https://m3u.work/OI0Q3l.m3u",
         "url": "https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8"
+      },
+      {
+        "name": "Neox",
+        "tvg_id": "Neox",
+        "tvg_name": "Neox",
+        "logo": "https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/neox_amarillo_cuadrado.jpg",
+        "group": "Generalistas",
+        "source": "https://m3u.work/OI0Q3l.m3u",
+        "url": "https://live.s2l.workers.dev/hls/neox"
       },
       {
         "name": "Nova",
