@@ -4,27 +4,27 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&
 #EXTINF:-1 tvg-id="La 2" tvg-name="La 2" tvg-logo="https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/la2_cuadrado.jpg" group-title="Generalistas",La 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
 #EXTINF:-1 tvg-id="Antena 3 HD" tvg-name="Antena 3" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/antena3_cuadrado.jpg" group-title="Generalistas",Antena 3
-https://atres-live.atresmedia.com/514fc4d1dd7f5e909884b9a34f3338f25de6ac81_ES_1798825746_1798854486/hlsts/live/antena3_usp/antena3_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/11805081b3b1c8b18d3e963c1d4d5431b52d0e5b_ES_1798880182_1798908922/hlsts/live/antena3_usp/antena3_usp.isml/playlist.m3u8
 #EXTINF:-1 tvg-id="Cuatro HD" tvg-name="Cuatro" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/cuatro_cuadrado.jpg" group-title="Generalistas",Cuatro
 https://live.s2l.workers.dev/hls/cuatro
 #EXTINF:-1 tvg-id="Telecinco HD" tvg-name="Telecinco" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/telecinco_cuadrado.jpg" group-title="Generalistas",Telecinco
 https://live.s2l.workers.dev/hls/telecinco
 #EXTINF:-1 tvg-id="La Sexta HD" tvg-name="La Sexta" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/lasexta_cuadrado.jpg" group-title="Generalistas",La Sexta
-https://atres-live.atresmedia.com/7e2a8a5e092b7e7c53e4cda2a7bb08e6dfe41933_ES_1798825746_1798854486/hlsts/live/lasexta_usp/lasexta_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/f3b413c29115cf1f232fba682b285bfed00df8b8_ES_1798880182_1798908922/hlsts/live/lasexta_usp/lasexta_usp.isml/playlist.m3u8
 #EXTINF:-1 tvg-id="La Séptima" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/laseptima_cuadrado.png" group-title="Generalistas",La Septima
 https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 #EXTINF:-1 tvg-id="Canal Sur Andalucía" tvg-name="Canal Sur Andalucía" tvg-logo="https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/canalsurandalucia_verde_cuadrado.jpg" group-title="Generalistas",Canal Sur Andalucía
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
 #EXTINF:-1 tvg-id="Neox" tvg-name="Neox" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/neox_amarillo_cuadrado.jpg" group-title="Generalistas",Neox
-https://atres-live.atresmedia.com/1c552f4703281514d58e50ada4abe2437f1dfd4c_ES_1798825747_1798854487/hlsts/live/neox_usp/neox_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/5354cae40b87fc167239829f09b49da45fc0f4c7_ES_1798880182_1798908922/hlsts/live/neox_usp/neox_usp.isml/playlist.m3u8
 #EXTINF:-1 tvg-id="Nova" tvg-name="Nova" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/nova_cuadrado.jpg" group-title="Generalistas",Nova
-https://atres-live.atresmedia.com/f966d5d47969859f60af0de9c73ed8fae5b9bb7b_ES_1798825747_1798854487/hlsts/live/nova_usp/nova_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/13c5e5351de99a9d42720e84a48a5d7e3a5e8566_ES_1798880182_1798908922/hlsts/live/nova_usp/nova_usp.isml/playlist.m3u8
 #EXTINF:-1 tvg-id="Atreseries" tvg-name="Atreseries" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/atreseries_cuadrado.jpg" group-title="Generalistas",Atreseries
-https://atres-live.atresmedia.com/0b46ab254ced153922d98ab987a1f94b18f79b69_ES_1798825747_1798854487/hlsts/live/a3series_usp/a3series_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/04f34fb0ebce907103afdd69a80a8872be77fb44_ES_1798880183_1798908923/hlsts/live/a3series_usp/a3series_usp.isml/playlist.m3u8
 #EXTINF:-1 tvg-id="Atrescine" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/refs/heads/main/a3cine_amarillo_cuadrado.jpg" group-title="Generalistas",Atrescine
 http://138.59.177.78:9999/play/a0fv/index.m3u8
 #EXTINF:-1 tvg-id="Mega" tvg-name="Mega" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/mega_cuadrado.jpg" group-title="Generalistas",Mega
-https://atres-live.atresmedia.com/4ddb595fe3615ff8b46b6d70a1b80937a66a4e50_ES_1798825747_1798854487/hlsts/live/mega_usp/mega_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/7c27ef3aa452a828f97e805e46624fd98685176e_ES_1798880183_1798908923/hlsts/live/mega_usp/mega_usp.isml/playlist.m3u8
 #EXTINF:-1 tvg-id="Divinity" tvg-name="Divinity" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/divinity_cuadrado.jpg" group-title="Generalistas",Divinity
 https://live.s2l.workers.dev/hls/divinity
 #EXTINF:-1 tvg-id="Factoría de Ficción" tvg-name="Factoría de Ficción" tvg-logo="https://raw.githubusercontent.com/pascgallardo/Iconos_TV/main/factoriadeficcion_cuadrado.jpg" group-title="Generalistas",Factoría de Ficción
