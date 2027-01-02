@@ -144,7 +144,7 @@ URL: https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playli
 Logo: https://github.com/pascgallardo/Iconos_TV/raw/refs/heads/main/trece_cuadrado.jpg
 Source: https://m3u.work/OI0Q3l.m3u
 --------------------------------------------------
-Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Generalistas",DMAX
+Name: DMAX
 TvgID: DMAX
 URL: http://90.163.85.113:8093/stream/51/index.m3u8
 Logo: https://yt3.googleusercontent.com/Ca0mIoINS454Gqy6iri-7EAYynHyFHlms0gCmZfqQHWdGW3lqoRv4FB_k94khn6WZRxj-PUIew=s900-c-k-c0x00ffffff-no-rj
@@ -535,20 +535,6 @@ TvgID: ES1600003FF
 TvgName: Planeta Salvaje
 URL: https://jmp2.uk/stvp-ES1600003FF
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600003FF_20260421T125606SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Terra Mater Wild
-TvgID: ES3100002GL
-TvgName: Terra Mater Wild
-URL: https://jmp2.uk/stvp-ES3100002GL
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3100002GL_20261026T043232SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: WaterBear
-TvgID: ESBC170000388
-TvgName: WaterBear
-URL: https://jmp2.uk/stvp-ESBC170000388
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC170000388_20241022T051159SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
@@ -1287,25 +1273,11 @@ URL: https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 Logo: https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png
 Source: https://m3u.work/YawDD3.m3u
 --------------------------------------------------
-Name: Sony One Hits Acción
-TvgID: ES300006QJ
-TvgName: Sony One Hits Acción
-URL: https://jmp2.uk/stvp-ES300006QJ
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300006QJ_20260707T051040SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Sony One Hits Comedia
-TvgID: ES300007KS
-TvgName: Sony One Hits Comedia
-URL: https://jmp2.uk/stvp-ES300007KS
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300007KS_20261201T052804SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Moviesphere
-TvgID: ES4200001MR
-TvgName: Moviesphere
-URL: https://jmp2.uk/stvp-ES4200001MR
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4200001MR_20261013T054750SQUARE.png
+Name: Acción+
+TvgID: ES1300002TA
+TvgName: Acción+
+URL: https://jmp2.uk/stvp-ES1300002TA
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300002TA_20261117T041718SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: Action Movie Channel
@@ -1315,11 +1287,11 @@ URL: https://jmp2.uk/stvp-ESBC40000248
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC40000248_20250107T024921SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Planeta de Cine
-TvgID: ES2800001G7
-TvgName: Planeta de Cine
-URL: https://jmp2.uk/stvp-ES2800001G7
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800001G7_20250624T022314SQUARE.png
+Name: Alma
+TvgID: ES1300005HE
+TvgName: Alma
+URL: https://jmp2.uk/stvp-ES1300005HE
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300005HE_20261117T041725SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: Bigtime - Películas Gratis
@@ -1327,20 +1299,6 @@ TvgID: ESBC2700003T8
 TvgName: Bigtime - Películas Gratis
 URL: https://jmp2.uk/stvp-ESBC2700003T8
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700003T8_20241022T050457SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Acción+
-TvgID: ES1300002TA
-TvgName: Acción+
-URL: https://jmp2.uk/stvp-ES1300002TA
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300002TA_20261117T041718SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Alma
-TvgID: ES1300005HE
-TvgName: Alma
-URL: https://jmp2.uk/stvp-ES1300005HE
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300005HE_20261117T041725SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: Books
@@ -1355,6 +1313,34 @@ TvgID: ES1300006Z3
 TvgName: Epic
 URL: https://jmp2.uk/stvp-ES1300006Z3
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300006Z3_20261117T041740SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: Moviesphere
+TvgID: ES4200001MR
+TvgName: Moviesphere
+URL: https://jmp2.uk/stvp-ES4200001MR
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4200001MR_20261013T054750SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: Planeta de Cine
+TvgID: ES2800001G7
+TvgName: Planeta de Cine
+URL: https://jmp2.uk/stvp-ES2800001G7
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800001G7_20250624T022314SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: Sony One Hits Acción
+TvgID: ES300006QJ
+TvgName: Sony One Hits Acción
+URL: https://jmp2.uk/stvp-ES300006QJ
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300006QJ_20260707T051040SQUARE.png
+Source: https://m3u.work/qKChzP8.m3u
+--------------------------------------------------
+Name: Sony One Hits Comedia
+TvgID: ES300007KS
+TvgName: Sony One Hits Comedia
+URL: https://jmp2.uk/stvp-ES300007KS
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300007KS_20261201T052804SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 
@@ -2231,20 +2217,6 @@ URL: https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-ligh
 Logo: https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/e8d66036-f48b-417d-961d-45b7bf5ca5c7.jpeg
 Source: https://m3u.work/ICEQGPH.m3u
 --------------------------------------------------
-Name: Vevo Latino
-TvgID: vevo-latino-es
-TvgName: vevo-latino-es
-URL: https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevolatinoes-rakutenes/playlist.m3u8?ads_amagi_channel_id=917&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=83.50.115.160&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-latino-es_es&ads_rtv_content_id=5979&ads_rtv_content_language=es&ads_rtvid=271859&ads_streaming_id=e561cb76-3ff0-43fb-9fc4-5bb7aab7c5d9&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-Logo: https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/acffba3b-1779-48a8-bf69-de8f2cdf69c2.jpeg
-Source: https://m3u.work/ICEQGPH.m3u
---------------------------------------------------
-Name: Vevo Pop
-TvgID: vevo-pop-es
-TvgName: vevo-pop-es
-URL: https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopes-rakutenes/playlist.m3u8?ads_amagi_channel_id=919&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=83.50.115.160&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-pop-es_es&ads_rtv_content_id=5980&ads_rtv_content_language=es&ads_rtvid=271859&ads_streaming_id=0c4a7149-1fa1-435a-ae44-6b32e58f5afb&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-Logo: https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/f796c006-b189-4b90-b8ff-6a42cf6d4bd7.jpeg
-Source: https://m3u.work/ICEQGPH.m3u
---------------------------------------------------
 
 Group: Navidad
 Name: Doctor Who Christmas
@@ -2783,13 +2755,6 @@ URL: https://jmp2.uk/stvp-ES2500001F9
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2500001F9_20261208T060951SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Deluxe Lounge
-TvgID: ESBA1500001C4
-TvgName: Deluxe Lounge HD
-URL: https://jmp2.uk/stvp-ESBA1500001C4
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA1500001C4_20260915T043012SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: ELEVN
 TvgID: ES700006IP
 TvgName: ELEVN
@@ -2797,32 +2762,11 @@ URL: https://jmp2.uk/stvp-ES700006IP
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700006IP_20261208T060957SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
-Name: Metal.Rocks
-TvgID: ES4400004OX
-TvgName: Metal.Rocks
-URL: https://jmp2.uk/stvp-ES4400004OX
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400004OX_20260609T043006SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: NEW KPOP
-TvgID: ES1700005ME
-TvgName: NEW KPOP
-URL: https://jmp2.uk/stvp-ES1700005ME
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700005ME_20251013T053458SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
 Name: SMTOWN
 TvgID: ES1000001EF
 TvgName: SMTOWN
 URL: https://jmp2.uk/stvp-ES1000001EF
 Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1000001EF_20261201T052720SQUARE.png
-Source: https://m3u.work/qKChzP8.m3u
---------------------------------------------------
-Name: Sol Música
-TvgID: ESBD2300004Y7
-TvgName: Sol Música
-URL: https://jmp2.uk/stvp-ESBD2300004Y7
-Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2300004Y7_20241022T051039SQUARE.png
 Source: https://m3u.work/qKChzP8.m3u
 --------------------------------------------------
 Name: Vevo Latino

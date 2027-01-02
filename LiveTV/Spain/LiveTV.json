@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01T17:18:28+01:00",
+  "date": "2027-01-02T16:00:17+01:00",
   "channels": {
     "Generalistas": [
       {
@@ -192,7 +192,7 @@
         "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8"
       },
       {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Generalistas\",DMAX",
+        "name": "DMAX",
         "tvg_id": "DMAX",
         "tvg_name": "",
         "logo": "https://yt3.googleusercontent.com/Ca0mIoINS454Gqy6iri-7EAYynHyFHlms0gCmZfqQHWdGW3lqoRv4FB_k94khn6WZRxj-PUIew=s900-c-k-c0x00ffffff-no-rj",
@@ -715,24 +715,6 @@
         "group": "Documentales",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES1600003FF"
-      },
-      {
-        "name": "Terra Mater Wild",
-        "tvg_id": "ES3100002GL",
-        "tvg_name": "Terra Mater Wild",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3100002GL_20261026T043232SQUARE.png",
-        "group": "Documentales",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES3100002GL"
-      },
-      {
-        "name": "WaterBear",
-        "tvg_id": "ESBC170000388",
-        "tvg_name": "WaterBear",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC170000388_20241022T051159SQUARE.png",
-        "group": "Documentales",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ESBC170000388"
       }
     ],
     "Infantiles": [
@@ -1750,31 +1732,13 @@
         "url": "https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8"
       },
       {
-        "name": "Sony One Hits Acción",
-        "tvg_id": "ES300006QJ",
-        "tvg_name": "Sony One Hits Acción",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300006QJ_20260707T051040SQUARE.png",
+        "name": "Acción+",
+        "tvg_id": "ES1300002TA",
+        "tvg_name": "Acción+",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300002TA_20261117T041718SQUARE.png",
         "group": "Cine",
         "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES300006QJ"
-      },
-      {
-        "name": "Sony One Hits Comedia",
-        "tvg_id": "ES300007KS",
-        "tvg_name": "Sony One Hits Comedia",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300007KS_20261201T052804SQUARE.png",
-        "group": "Cine",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES300007KS"
-      },
-      {
-        "name": "Moviesphere",
-        "tvg_id": "ES4200001MR",
-        "tvg_name": "Moviesphere",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4200001MR_20261013T054750SQUARE.png",
-        "group": "Cine",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES4200001MR"
+        "url": "https://jmp2.uk/stvp-ES1300002TA"
       },
       {
         "name": "Action Movie Channel",
@@ -1786,13 +1750,13 @@
         "url": "https://jmp2.uk/stvp-ESBC40000248"
       },
       {
-        "name": "Planeta de Cine",
-        "tvg_id": "ES2800001G7",
-        "tvg_name": "Planeta de Cine",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800001G7_20250624T022314SQUARE.png",
+        "name": "Alma",
+        "tvg_id": "ES1300005HE",
+        "tvg_name": "Alma",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300005HE_20261117T041725SQUARE.png",
         "group": "Cine",
         "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES2800001G7"
+        "url": "https://jmp2.uk/stvp-ES1300005HE"
       },
       {
         "name": "Bigtime - Películas Gratis",
@@ -1802,24 +1766,6 @@
         "group": "Cine",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ESBC2700003T8"
-      },
-      {
-        "name": "Acción+",
-        "tvg_id": "ES1300002TA",
-        "tvg_name": "Acción+",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300002TA_20261117T041718SQUARE.png",
-        "group": "Cine",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES1300002TA"
-      },
-      {
-        "name": "Alma",
-        "tvg_id": "ES1300005HE",
-        "tvg_name": "Alma",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1300005HE_20261117T041725SQUARE.png",
-        "group": "Cine",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES1300005HE"
       },
       {
         "name": "Books",
@@ -1838,6 +1784,42 @@
         "group": "Cine",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES1300006Z3"
+      },
+      {
+        "name": "Moviesphere",
+        "tvg_id": "ES4200001MR",
+        "tvg_name": "Moviesphere",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4200001MR_20261013T054750SQUARE.png",
+        "group": "Cine",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES4200001MR"
+      },
+      {
+        "name": "Planeta de Cine",
+        "tvg_id": "ES2800001G7",
+        "tvg_name": "Planeta de Cine",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800001G7_20250624T022314SQUARE.png",
+        "group": "Cine",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES2800001G7"
+      },
+      {
+        "name": "Sony One Hits Acción",
+        "tvg_id": "ES300006QJ",
+        "tvg_name": "Sony One Hits Acción",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300006QJ_20260707T051040SQUARE.png",
+        "group": "Cine",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES300006QJ"
+      },
+      {
+        "name": "Sony One Hits Comedia",
+        "tvg_id": "ES300007KS",
+        "tvg_name": "Sony One Hits Comedia",
+        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300007KS_20261201T052804SQUARE.png",
+        "group": "Cine",
+        "source": "https://m3u.work/qKChzP8.m3u",
+        "url": "https://jmp2.uk/stvp-ES300007KS"
       }
     ],
     "Series": [
@@ -2956,24 +2938,6 @@
         "group": "Música",
         "source": "https://m3u.work/ICEQGPH.m3u",
         "url": "https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8?ads_amagi_channel_id=870&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=83.50.115.160&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=that-s-rock_es&ads_rtv_content_id=5352&ads_rtv_content_language=en&ads_rtvid=271859&ads_streaming_id=523e542a-6bd6-4349-841a-0800421ea4e7&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor"
-      },
-      {
-        "name": "Vevo Latino",
-        "tvg_id": "vevo-latino-es",
-        "tvg_name": "vevo-latino-es",
-        "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/acffba3b-1779-48a8-bf69-de8f2cdf69c2.jpeg",
-        "group": "Música",
-        "source": "https://m3u.work/ICEQGPH.m3u",
-        "url": "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevolatinoes-rakutenes/playlist.m3u8?ads_amagi_channel_id=917&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=83.50.115.160&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-latino-es_es&ads_rtv_content_id=5979&ads_rtv_content_language=es&ads_rtvid=271859&ads_streaming_id=e561cb76-3ff0-43fb-9fc4-5bb7aab7c5d9&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor"
-      },
-      {
-        "name": "Vevo Pop",
-        "tvg_id": "vevo-pop-es",
-        "tvg_name": "vevo-pop-es",
-        "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/f796c006-b189-4b90-b8ff-6a42cf6d4bd7.jpeg",
-        "group": "Música",
-        "source": "https://m3u.work/ICEQGPH.m3u",
-        "url": "https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopes-rakutenes/playlist.m3u8?ads_amagi_channel_id=919&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=83.50.115.160&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=16&ads_rtv_channel_name=vevo-pop-es_es&ads_rtv_content_id=5980&ads_rtv_content_language=es&ads_rtvid=271859&ads_streaming_id=0c4a7149-1fa1-435a-ae44-6b32e58f5afb&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor"
       }
     ],
     "Navidad": [
@@ -3662,15 +3626,6 @@
         "url": "https://jmp2.uk/stvp-ES2500001F9"
       },
       {
-        "name": "Deluxe Lounge",
-        "tvg_id": "ESBA1500001C4",
-        "tvg_name": "Deluxe Lounge HD",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA1500001C4_20260915T043012SQUARE.png",
-        "group": "Música & ambiente",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ESBA1500001C4"
-      },
-      {
         "name": "ELEVN",
         "tvg_id": "ES700006IP",
         "tvg_name": "ELEVN",
@@ -3680,24 +3635,6 @@
         "url": "https://jmp2.uk/stvp-ES700006IP"
       },
       {
-        "name": "Metal.Rocks",
-        "tvg_id": "ES4400004OX",
-        "tvg_name": "Metal.Rocks",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400004OX_20260609T043006SQUARE.png",
-        "group": "Música & ambiente",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES4400004OX"
-      },
-      {
-        "name": "NEW KPOP",
-        "tvg_id": "ES1700005ME",
-        "tvg_name": "NEW KPOP",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700005ME_20251013T053458SQUARE.png",
-        "group": "Música & ambiente",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ES1700005ME"
-      },
-      {
         "name": "SMTOWN",
         "tvg_id": "ES1000001EF",
         "tvg_name": "SMTOWN",
@@ -3705,15 +3642,6 @@
         "group": "Música & ambiente",
         "source": "https://m3u.work/qKChzP8.m3u",
         "url": "https://jmp2.uk/stvp-ES1000001EF"
-      },
-      {
-        "name": "Sol Música",
-        "tvg_id": "ESBD2300004Y7",
-        "tvg_name": "Sol Música",
-        "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2300004Y7_20241022T051039SQUARE.png",
-        "group": "Música & ambiente",
-        "source": "https://m3u.work/qKChzP8.m3u",
-        "url": "https://jmp2.uk/stvp-ESBD2300004Y7"
       },
       {
         "name": "Vevo Latino",
